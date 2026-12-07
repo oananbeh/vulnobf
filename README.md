@@ -2,7 +2,7 @@
 
 Replication package for the paper
 
-> Dafer Alali and Obieda Ananbeh. *Beyond Accuracy: A Pair-Level Evaluation of Vulnerability Detectors under Code Obfuscation on PrimeVul.
+> Obieda Ananbeh and Dafer Alali. *Beyond Accuracy: A Pair-Level Evaluation of Vulnerability Detectors under Code Obfuscation on PrimeVul.
 
 The paper asks how much pair-level signal vulnerability detectors hold on clean PrimeVul vulnerable/patched pairs, and how code obfuscation changes that signal. This repository has the code for the obfuscation operators, normalizers, detectors and analyses, the stored per-pair results of every run, and scripts that check the numbers in the paper against those results.
 
