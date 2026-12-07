@@ -198,7 +198,7 @@ The code is released under the MIT licence (`LICENSE`). PrimeVul is not redistri
 If you use this code, cite the paper and the repository.
 
     @misc{Alali2026vulnobf,
-      author       = {Alali, Dafer and Ananbeh, Obieda},
+      author       = {Ananbeh, Obieda and Alali, Dafer},
       title        = {{vulnobf}: Replication package for a pair-level evaluation of vulnerability detectors under code obfuscation on {PrimeVul}},
       year         = {2026},
       howpublished = {GitHub repository, \url{https://github.com/oananbeh/vulnobf}},
