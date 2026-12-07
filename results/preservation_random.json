@@ -1,0 +1,170 @@
+{
+ "train": {
+  "n_functions": 7518,
+  "ops": {
+   "rename": {
+    "changed": 7352,
+    "changed_rate": 0.9779196594839052,
+    "structural_ok": 7358,
+    "changed_and_structural_ok": 7277
+   },
+   "strenc": {
+    "changed": 4621,
+    "changed_rate": 0.614658153764299,
+    "structural_ok": 7358,
+    "changed_and_structural_ok": 4509
+   },
+   "deadcode": {
+    "changed": 7449,
+    "changed_rate": 0.9908220271348763,
+    "structural_ok": 7358,
+    "changed_and_structural_ok": 7358
+   },
+   "opaque": {
+    "changed": 7026,
+    "changed_rate": 0.9345570630486831,
+    "structural_ok": 7358,
+    "changed_and_structural_ok": 6948
+   },
+   "flatten": {
+    "changed": 7449,
+    "changed_rate": 0.9908220271348763,
+    "structural_ok": 7358,
+    "changed_and_structural_ok": 7358
+   },
+   "allops": {
+    "changed": 7500,
+    "changed_rate": 0.9976057462090981,
+    "structural_ok": 7358,
+    "changed_and_structural_ok": 7358
+   }
+  },
+  "n_pairs": 3759,
+  "pairing": {
+   "mode": "random",
+   "seed": 0,
+   "source_pairs_pooled": 4699,
+   "pairs_kept": 3759,
+   "from_published": {
+    "train": 3039,
+    "valid": 386,
+    "test": 334
+   },
+   "commit_mismatch": 11,
+   "dropped": 0,
+   "pairs_in_file": 3759
+  }
+ },
+ "valid": {
+  "n_functions": 940,
+  "ops": {
+   "rename": {
+    "changed": 918,
+    "changed_rate": 0.9765957446808511,
+    "structural_ok": 920,
+    "changed_and_structural_ok": 910
+   },
+   "strenc": {
+    "changed": 589,
+    "changed_rate": 0.6265957446808511,
+    "structural_ok": 920,
+    "changed_and_structural_ok": 574
+   },
+   "deadcode": {
+    "changed": 930,
+    "changed_rate": 0.9893617021276596,
+    "structural_ok": 920,
+    "changed_and_structural_ok": 920
+   },
+   "opaque": {
+    "changed": 869,
+    "changed_rate": 0.924468085106383,
+    "structural_ok": 920,
+    "changed_and_structural_ok": 863
+   },
+   "flatten": {
+    "changed": 930,
+    "changed_rate": 0.9893617021276596,
+    "structural_ok": 920,
+    "changed_and_structural_ok": 920
+   },
+   "allops": {
+    "changed": 940,
+    "changed_rate": 1.0,
+    "structural_ok": 920,
+    "changed_and_structural_ok": 920
+   }
+  },
+  "n_pairs": 470,
+  "pairing": {
+   "mode": "random",
+   "seed": 0,
+   "source_pairs_pooled": 4699,
+   "pairs_kept": 470,
+   "from_published": {
+    "train": 378,
+    "valid": 45,
+    "test": 47
+   },
+   "commit_mismatch": 3,
+   "dropped": 0,
+   "pairs_in_file": 470
+  }
+ },
+ "test": {
+  "n_functions": 940,
+  "ops": {
+   "rename": {
+    "changed": 918,
+    "changed_rate": 0.9765957446808511,
+    "structural_ok": 927,
+    "changed_and_structural_ok": 916
+   },
+   "strenc": {
+    "changed": 534,
+    "changed_rate": 0.5680851063829787,
+    "structural_ok": 927,
+    "changed_and_structural_ok": 532
+   },
+   "deadcode": {
+    "changed": 931,
+    "changed_rate": 0.9904255319148936,
+    "structural_ok": 927,
+    "changed_and_structural_ok": 927
+   },
+   "opaque": {
+    "changed": 878,
+    "changed_rate": 0.9340425531914893,
+    "structural_ok": 927,
+    "changed_and_structural_ok": 874
+   },
+   "flatten": {
+    "changed": 931,
+    "changed_rate": 0.9904255319148936,
+    "structural_ok": 927,
+    "changed_and_structural_ok": 927
+   },
+   "allops": {
+    "changed": 933,
+    "changed_rate": 0.9925531914893617,
+    "structural_ok": 927,
+    "changed_and_structural_ok": 927
+   }
+  },
+  "n_pairs": 470,
+  "pairing": {
+   "mode": "random",
+   "seed": 0,
+   "source_pairs_pooled": 4699,
+   "pairs_kept": 470,
+   "from_published": {
+    "train": 367,
+    "valid": 49,
+    "test": 54
+   },
+   "commit_mismatch": 0,
+   "dropped": 0,
+   "pairs_in_file": 470
+  }
+ }
+}

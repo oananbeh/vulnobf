@@ -1,0 +1,2 @@
+[18:52:24] flawfinder__static__rnd seed=0: flawfinder: 11735 unique texts over 19740 evaluations
+[18:56:27] flawfinder__static__rnd seed=0: done in 241s; clean F1=0.368 pair_correct=0.006

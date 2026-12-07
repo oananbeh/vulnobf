@@ -1,0 +1,5 @@
+[07:20:58] codebert__Tho_strenc seed=0: tokenizing training variants: ['clean', 'rename', 'deadcode', 'opaque', 'flatten']
+[07:24:56] codebert__Tho_strenc seed=0: epoch 1/3 mean loss 0.6977
+[07:26:27] codebert__Tho_strenc seed=0: epoch 2/3 mean loss 0.6953
+[07:27:58] codebert__Tho_strenc seed=0: epoch 3/3 mean loss 0.6945
+[07:30:02] codebert__Tho_strenc seed=0: done in 545s; clean F1=0.297 pair_correct=0.034

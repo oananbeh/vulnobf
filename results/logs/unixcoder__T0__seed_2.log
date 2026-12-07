@@ -1,0 +1,5 @@
+[07:27:28] unixcoder__T0 seed=2: tokenizing training variants: ['clean']
+[07:29:24] unixcoder__T0 seed=2: epoch 1/3 mean loss 0.7080
+[07:30:55] unixcoder__T0 seed=2: epoch 2/3 mean loss 0.6997
+[07:32:26] unixcoder__T0 seed=2: epoch 3/3 mean loss 0.6947
+[07:34:17] unixcoder__T0 seed=2: done in 413s; clean F1=0.462 pair_correct=0.053

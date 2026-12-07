@@ -1,0 +1,9 @@
+detector: llm
+regime: zeroshot
+train_ops: []
+seeds:
+- 0
+condition: qwen__zeroshot__matched__rnd
+data:
+  processed_dir: data/processed_random
+  test_split: test_matched

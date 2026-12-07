@@ -1,0 +1,9 @@
+condition: cppcheck__static
+detector: static
+regime: static
+train_ops: []
+seeds:
+- 0
+static:
+  enable: warning,portability
+  tool: cppcheck

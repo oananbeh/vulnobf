@@ -1,0 +1,31 @@
+<project>/.venv/lib64/python3.11/site-packages/transformers/tokenization_utils_base.py:1601: FutureWarning: `clean_up_tokenization_spaces` was not set. It will be set to `True` by default. This behavior will be depracted in transformers v4.45, and will be then set to `False` by default. For more details check this issue: https://github.com/huggingface/transformers/issues/31884
+  warnings.warn(
+python 3.11.13 Linux-4.18.0-553.158.1.el8_10.x86_64-x86_64-with-glibc2.28
+numpy            1.26.4         want 1.26.4   OK
+scipy            1.14.1         want 1.14.1   OK
+sklearn          1.5.2          want 1.5.2    OK
+pandas           2.2.2          want 2.2.2    OK
+transformers     4.44.2         want 4.44.2   OK
+tokenizers       0.19.1         want 0.19.1   OK
+huggingface_hub  0.24.6         want 0.24.6   OK
+torch            2.4.1+cu121    want 2.4.1    OK
+HF_HUB_OFFLINE = 1
+HF cache: <home>/.cache/huggingface/hub
+
+microsoft/codebert-base
+  pinned revision : 3b0952feddeffad0063f274080e3c23d75e7eb39
+  snapshot present: True
+  snapshot files  : ['.gitattributes', 'README.md', 'config.json', 'flax_model.msgpack', 'merges.txt', 'pytorch_model.bin', 'rust_model.ot', 'special_tokens_map.json', 'tf_model.h5', 'tokenizer_config.json', 'vocab.json']
+  refs/main       : 3b0952feddeffad0063f274080e3c23d75e7eb39
+  loaded          : RobertaTokenizerFast, vocab 50265, resolved revision 3b0952feddeffad0063f274080e3c23d75e7eb39, vocab sha256[:16] d414d3302369632c
+  ids of 'int main(void){return 0;}': [2544, 1049, 1640, 47908, 48512, 30921, 321, 48803]
+
+microsoft/unixcoder-base
+  pinned revision : 5604afdc964f6c53782a6813140ade5216b99006
+  snapshot present: True
+  snapshot files  : ['.gitattributes', 'README.md', 'config.json', 'merges.txt', 'pytorch_model.bin', 'special_tokens_map.json', 'tokenizer_config.json', 'vocab.json']
+  refs/main       : 5604afdc964f6c53782a6813140ade5216b99006
+  loaded          : RobertaTokenizerFast, vocab 51416, resolved revision 5604afdc964f6c53782a6813140ade5216b99006, vocab sha256[:16] 471111d35f0ee1f7
+  ids of 'int main(void){return 0;}': [430, 3185, 126, 895, 948, 427, 461, 5961]
+
+PRE-FLIGHT OK

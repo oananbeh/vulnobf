@@ -1,0 +1,5 @@
+[10:04:03] unixcoder__Tho_opaque__rnd seed=2: tokenizing training variants: ['clean', 'rename', 'strenc', 'deadcode', 'flatten']
+[10:07:37] unixcoder__Tho_opaque__rnd seed=2: epoch 1/3 mean loss 0.7080
+[10:09:08] unixcoder__Tho_opaque__rnd seed=2: epoch 2/3 mean loss 0.6989
+[10:10:39] unixcoder__Tho_opaque__rnd seed=2: epoch 3/3 mean loss 0.6966
+[10:12:57] unixcoder__Tho_opaque__rnd seed=2: done in 535s; clean F1=0.204 pair_correct=0.026

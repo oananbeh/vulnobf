@@ -1,0 +1,263 @@
+{
+ "conditions": {
+  "bow__T0": {
+   "seeds": [
+    0
+   ]
+  },
+  "bow__Tall": {
+   "seeds": [
+    0
+   ]
+  },
+  "codebert__T0": {
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "codebert__Tall": {
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "codebert__Tho_deadcode": {
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "codebert__Tho_flatten": {
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "codebert__Tho_opaque": {
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "codebert__Tho_rename": {
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "codebert__Tho_strenc": {
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "cppcheck__static": {
+   "seeds": [
+    0
+   ]
+  },
+  "flawfinder__static": {
+   "seeds": [
+    0
+   ]
+  },
+  "qwen__zeroshot": {
+   "seeds": [
+    0
+   ]
+  },
+  "unixcoder__T0": {
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "unixcoder__Tall": {
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "unixcoder__Tho_deadcode": {
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "unixcoder__Tho_flatten": {
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "unixcoder__Tho_opaque": {
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "unixcoder__Tho_rename": {
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "unixcoder__Tho_strenc": {
+   "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  }
+ },
+ "rq1_friedman": {
+  "codebert": {
+   "chi2": 5.91469194312796,
+   "p": 0.43281397008319245,
+   "n_blocks": 5,
+   "k": 7,
+   "mean_ranks": {
+    "clean": 3.7,
+    "rename": 4.1,
+    "strenc": 4.5,
+    "deadcode": 3.5,
+    "opaque": 3.4,
+    "flatten": 3.2,
+    "allops": 5.6
+   },
+   "per_op": {
+    "rename": {
+     "cliffs_delta_vs_clean": 0.04,
+     "nemenyi_p_vs_clean": 0.9999491375333786,
+     "cliff_label": "negligible"
+    },
+    "strenc": {
+     "cliffs_delta_vs_clean": 0.2,
+     "nemenyi_p_vs_clean": 0.9972342151902647,
+     "cliff_label": "small"
+    },
+    "deadcode": {
+     "cliffs_delta_vs_clean": -0.08,
+     "nemenyi_p_vs_clean": 0.9999991718657665,
+     "cliff_label": "negligible"
+    },
+    "opaque": {
+     "cliffs_delta_vs_clean": -0.12,
+     "nemenyi_p_vs_clean": 0.9999907276994078,
+     "cliff_label": "negligible"
+    },
+    "flatten": {
+     "cliffs_delta_vs_clean": -0.04,
+     "nemenyi_p_vs_clean": 0.9998118536204649,
+     "cliff_label": "negligible"
+    },
+    "allops": {
+     "cliffs_delta_vs_clean": 0.28,
+     "nemenyi_p_vs_clean": 0.8071132944144511,
+     "cliff_label": "small"
+    }
+   }
+  },
+  "unixcoder": {
+   "chi2": 13.79335793357933,
+   "p": 0.032031603736107916,
+   "n_blocks": 5,
+   "k": 7,
+   "mean_ranks": {
+    "clean": 5.3,
+    "rename": 3.5,
+    "strenc": 5.1,
+    "deadcode": 2.4,
+    "opaque": 1.9,
+    "flatten": 5.5,
+    "allops": 4.3
+   },
+   "per_op": {
+    "rename": {
+     "cliffs_delta_vs_clean": -0.4,
+     "nemenyi_p_vs_clean": 0.8440405985517812,
+     "cliff_label": "medium"
+    },
+    "strenc": {
+     "cliffs_delta_vs_clean": -0.12,
+     "nemenyi_p_vs_clean": 0.9999991718657665,
+     "cliff_label": "negligible"
+    },
+    "deadcode": {
+     "cliffs_delta_vs_clean": -0.84,
+     "nemenyi_p_vs_clean": 0.33914006485373904,
+     "cliff_label": "large"
+    },
+    "opaque": {
+     "cliffs_delta_vs_clean": -0.8,
+     "nemenyi_p_vs_clean": 0.16329814541030796,
+     "cliff_label": "large"
+    },
+    "flatten": {
+     "cliffs_delta_vs_clean": 0.08,
+     "nemenyi_p_vs_clean": 0.9999991718657665,
+     "cliff_label": "negligible"
+    },
+    "allops": {
+     "cliffs_delta_vs_clean": -0.24,
+     "nemenyi_p_vs_clean": 0.9906454989272447,
+     "cliff_label": "small"
+    }
+   }
+  }
+ },
+ "tables": [
+  "fig_rq1_pair_correct.png",
+  "metrics_long.csv",
+  "posthoc_pair_ranking.csv",
+  "rq1.tex",
+  "rq1_drops.csv",
+  "rq2.tex",
+  "rq2_transfer.csv",
+  "rq3_normalization.csv",
+  "rq4_preservation.csv",
+  "truncation.csv"
+ ]
+}

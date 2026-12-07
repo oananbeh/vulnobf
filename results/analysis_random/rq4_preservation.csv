@@ -1,0 +1,19 @@
+split,operator,functions,changed,changed rate,structurally ok,standalone-compilable originals,of which still compile
+train,rename,7518,7352,0.978,7358,n/a,n/a
+train,strenc,7518,4621,0.615,7358,n/a,n/a
+train,deadcode,7518,7449,0.991,7358,n/a,n/a
+train,opaque,7518,7026,0.935,7358,n/a,n/a
+train,flatten,7518,7449,0.991,7358,n/a,n/a
+train,allops,7518,7500,0.998,7358,n/a,n/a
+valid,rename,940,918,0.977,920,n/a,n/a
+valid,strenc,940,589,0.627,920,n/a,n/a
+valid,deadcode,940,930,0.989,920,n/a,n/a
+valid,opaque,940,869,0.924,920,n/a,n/a
+valid,flatten,940,930,0.989,920,n/a,n/a
+valid,allops,940,940,1.000,920,n/a,n/a
+test,rename,940,918,0.977,927,n/a,n/a
+test,strenc,940,534,0.568,927,n/a,n/a
+test,deadcode,940,931,0.990,927,n/a,n/a
+test,opaque,940,878,0.934,927,n/a,n/a
+test,flatten,940,931,0.990,927,n/a,n/a
+test,allops,940,933,0.993,927,n/a,n/a

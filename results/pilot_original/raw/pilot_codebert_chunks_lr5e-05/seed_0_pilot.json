@@ -1,0 +1,163 @@
+{
+ "condition": "pilot_codebert_chunks_lr5e-05",
+ "seed": 0,
+ "config": {
+  "data": {
+   "repo": "colin/PrimeVul",
+   "processed_dir": "data/processed"
+  },
+  "obfuscation": {
+   "seed": 0
+  },
+  "seeds": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "encoder": {
+   "max_len": 512,
+   "batch_size": 16,
+   "eval_batch_size": 64,
+   "lr": 5e-05,
+   "weight_decay": 0.01,
+   "epochs": 10,
+   "warmup_ratio": 0.06,
+   "grad_clip": 1.0,
+   "fp16": true,
+   "input_mode": "chunks",
+   "max_chunks": 4,
+   "eval_each_epoch": true,
+   "grad_accum": 4
+  },
+  "bow": {
+   "min_df": 2,
+   "max_features": 50000,
+   "C": 1.0,
+   "max_iter": 2000
+  },
+  "llm": {
+   "model_id": "Qwen/Qwen2.5-Coder-7B-Instruct",
+   "quantize": "4bit",
+   "max_code_tokens": 2048,
+   "batch_size": 4
+  },
+  "smoke_overrides": {
+   "encoder": {
+    "epochs": 1,
+    "batch_size": 4,
+    "eval_batch_size": 8,
+    "max_len": 128
+   },
+   "llm": {
+    "model_id": "Qwen/Qwen2.5-Coder-0.5B-Instruct",
+    "quantize": "none",
+    "batch_size": 2,
+    "max_code_tokens": 384
+   }
+  },
+  "condition": "pilot_codebert_chunks_lr5e-05",
+  "detector": "encoder",
+  "model_id": "microsoft/codebert-base",
+  "regime": "T0",
+  "train_ops": []
+ },
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 0.6994043760174928,
+   "valid_auc": 0.4967881944444445,
+   "valid_rank_share": 0.5,
+   "valid_accuracy": 0.5
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.6968730076926959,
+   "valid_auc": 0.5125065104166666,
+   "valid_rank_share": 0.6010416666666667,
+   "valid_accuracy": 0.5
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.6973887065122294,
+   "valid_auc": 0.5139344618055556,
+   "valid_rank_share": 0.5395833333333333,
+   "valid_accuracy": 0.5
+  },
+  {
+   "epoch": 4,
+   "train_loss": 0.6964416368756183,
+   "valid_auc": 0.5220594618055556,
+   "valid_rank_share": 0.5875,
+   "valid_accuracy": 0.5
+  },
+  {
+   "epoch": 5,
+   "train_loss": 0.6957118371009322,
+   "valid_auc": 0.5200130208333333,
+   "valid_rank_share": 0.6,
+   "valid_accuracy": 0.5
+  },
+  {
+   "epoch": 6,
+   "train_loss": 0.6962246512068755,
+   "valid_auc": 0.5208723958333333,
+   "valid_rank_share": 0.6041666666666666,
+   "valid_accuracy": 0.5
+  },
+  {
+   "epoch": 7,
+   "train_loss": 0.6948461361213668,
+   "valid_auc": 0.5028537326388889,
+   "valid_rank_share": 0.5479166666666667,
+   "valid_accuracy": 0.5
+  },
+  {
+   "epoch": 8,
+   "train_loss": 0.694796070834547,
+   "valid_auc": 0.5036675347222221,
+   "valid_rank_share": 0.5552083333333333,
+   "valid_accuracy": 0.5
+  },
+  {
+   "epoch": 9,
+   "train_loss": 0.6942349453683131,
+   "valid_auc": 0.5008246527777778,
+   "valid_rank_share": 0.5375,
+   "valid_accuracy": 0.5
+  },
+  {
+   "epoch": 10,
+   "train_loss": 0.6939531862735748,
+   "valid_auc": 0.48955512152777775,
+   "valid_rank_share": 0.528125,
+   "valid_accuracy": 0.5
+  }
+ ],
+ "valid_clean": {
+  "n": 960,
+  "n_pairs": 480,
+  "tp": 480,
+  "fp": 480,
+  "fn": 0,
+  "tn": 0,
+  "accuracy": 0.5,
+  "precision": 0.5,
+  "recall": 1.0,
+  "f1": 0.6666666666666666,
+  "auc": 0.48955512152777775,
+  "pair_correct": 0.0,
+  "pair_both_vuln": 1.0,
+  "pair_both_benign": 0.0,
+  "pair_reverse": 0.0,
+  "pair_counts": {
+   "correct": 0,
+   "both_vuln": 480,
+   "both_benign": 0,
+   "reverse": 0,
+   "total": 480
+  }
+ },
+ "wall_time_sec": 2513.09
+}

@@ -1,0 +1,42 @@
+<project>/.venv/lib64/python3.11/site-packages/transformers/tokenization_utils_base.py:1601: FutureWarning: `clean_up_tokenization_spaces` was not set. It will be set to `True` by default. This behavior will be depracted in transformers v4.45, and will be then set to `False` by default. For more details check this issue: https://github.com/huggingface/transformers/issues/31884
+  warnings.warn(
+{
+ "chrono": {
+  "n_pairs": 435,
+  "microsoft/codebert-base": {
+   "revision": "3b0952feddeffad0063f274080e3c23d75e7eb39",
+   "share_identical_first_510_tokens": 0.3724137931034483,
+   "share_first_diff_beyond_510_model_tokens": 0.3724137931034483,
+   "share_first_diff_beyond_510_regex_proxy": 0.20919540229885059,
+   "share_identical_clean_text": 0.0,
+   "mean_model_tokens_per_regex_token": 2.1320146632635346
+  },
+  "microsoft/unixcoder-base": {
+   "revision": "5604afdc964f6c53782a6813140ade5216b99006",
+   "share_identical_first_510_tokens": 0.30344827586206896,
+   "share_first_diff_beyond_510_model_tokens": 0.30344827586206896,
+   "share_first_diff_beyond_510_regex_proxy": 0.20919540229885059,
+   "share_identical_clean_text": 0.0,
+   "mean_model_tokens_per_regex_token": 1.580629551974967
+  }
+ },
+ "random": {
+  "n_pairs": 470,
+  "microsoft/codebert-base": {
+   "revision": "3b0952feddeffad0063f274080e3c23d75e7eb39",
+   "share_identical_first_510_tokens": 0.3468085106382979,
+   "share_first_diff_beyond_510_model_tokens": 0.3468085106382979,
+   "share_first_diff_beyond_510_regex_proxy": 0.19148936170212766,
+   "share_identical_clean_text": 0.0,
+   "mean_model_tokens_per_regex_token": 2.141799406286927
+  },
+  "microsoft/unixcoder-base": {
+   "revision": "5604afdc964f6c53782a6813140ade5216b99006",
+   "share_identical_first_510_tokens": 0.2936170212765957,
+   "share_first_diff_beyond_510_model_tokens": 0.2936170212765957,
+   "share_first_diff_beyond_510_regex_proxy": 0.19148936170212766,
+   "share_identical_clean_text": 0.0,
+   "mean_model_tokens_per_regex_token": 1.5803262004176029
+  }
+ }
+}

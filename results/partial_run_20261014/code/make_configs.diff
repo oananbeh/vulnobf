@@ -1,0 +1,41 @@
+--- vulnobf/scripts/make_configs.py	2026-10-14 14:58:13.000000000 +0000
++++ vulnobf_release/scripts/make_configs.py	2026-11-29 19:14:20.005331129 +0000
+@@ -7,8 +7,6 @@
+ ap = argparse.ArgumentParser()
+ ap.add_argument("--v2", action="store_true", help="encoder rerun: write *__v2 encoder conditions with the settings below")
+ ap.add_argument("--static", action="store_true", help="also write the static-analyser conditions")
+-ap.add_argument("--matched", action="store_true",
+-                help="write *__T0__matched conditions: same training as T0, scored on data/<dir>/test_matched.jsonl")
+ ap.add_argument("--mode", default="chunks", choices=["head", "chunks"])
+ ap.add_argument("--lr", type=float, default=2e-5)
+ ap.add_argument("--epochs", type=int, default=10)
+@@ -38,29 +36,6 @@
+         yaml.safe_dump(d2, f, sort_keys=False)
+ 
+ 
+-def dump_matched(name, d, enc=None):
+-    d = dict(d, condition=name)
+-    if enc:
+-        d["encoder"] = enc
+-    for suffix, pdir in (("", "data/processed"), ("__rnd", "data/processed_random")):
+-        d2 = dict(d, condition=name + suffix, data={"processed_dir": pdir, "test_split": "test_matched"})
+-        with open(os.path.join(out, f"{name}{suffix}.yaml"), "w") as f:
+-            yaml.safe_dump(d2, f, sort_keys=False)
+-
+-
+-if args.matched:
+-    enc = {"input_mode": args.mode, "max_chunks": args.max_chunks, "lr": args.lr, "epochs": args.epochs,
+-           "grad_accum": args.grad_accum, "eval_each_epoch": True}
+-    for det, model in [("codebert", "microsoft/codebert-base"), ("unixcoder", "microsoft/unixcoder-base")]:
+-        dump_matched(f"{det}__T0__matched", {"detector": "encoder", "model_id": model, "regime": "T0", "train_ops": []}, enc)
+-    dump_matched("qwen__zeroshot__matched", {"detector": "llm", "regime": "zeroshot", "train_ops": [], "seeds": [0]})
+-    for tool, extra in (("flawfinder", {"minlevel": 1}), ("cppcheck", {"enable": "warning,portability"})):
+-        dump_matched(f"{tool}__static__matched", {"detector": "static", "regime": "static", "train_ops": [],
+-                                                 "seeds": [0], "static": dict(extra, tool=tool)})
+-    dump_matched("bow__T0__matched", {"detector": "bow", "regime": "T0", "train_ops": [], "seeds": [0]})
+-    print("wrote matched configs")
+-    sys.exit(0)
+-
+ if args.static:
+     for tool, extra in (("flawfinder", {"minlevel": 1}), ("cppcheck", {"enable": "warning,portability"})):
+         dump(f"{tool}__static", {"condition": f"{tool}__static", "detector": "static", "regime": "static",

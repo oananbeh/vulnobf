@@ -1,0 +1,8 @@
+condition: qwen__zeroshot__rnd
+detector: llm
+regime: zeroshot
+train_ops: []
+seeds:
+- 0
+data:
+  processed_dir: data/processed_random

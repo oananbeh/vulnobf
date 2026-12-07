@@ -1,0 +1,5 @@
+condition: unixcoder__T0
+detector: encoder
+model_id: microsoft/unixcoder-base
+regime: T0
+train_ops: []

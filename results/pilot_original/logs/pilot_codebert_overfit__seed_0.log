@@ -1,0 +1,32 @@
+[13:43:16] pilot_codebert_overfit seed=0: mode=head max_chunks=1 lr=5e-05 epochs=30 batch=16 accum=1 train_n=200; tokenizing training variants: ['clean']
+[13:43:26] pilot_codebert_overfit seed=0: epoch 1/30 mean loss 0.7029 valid_auc=0.509 valid_rank_share=0.535 valid_accuracy=0.502
+[13:43:34] pilot_codebert_overfit seed=0: epoch 2/30 mean loss 0.6959 valid_auc=0.517 valid_rank_share=0.543 valid_accuracy=0.500
+[13:43:42] pilot_codebert_overfit seed=0: epoch 3/30 mean loss 0.7075 valid_auc=0.516 valid_rank_share=0.539 valid_accuracy=0.500
+[13:43:50] pilot_codebert_overfit seed=0: epoch 4/30 mean loss 0.7143 valid_auc=0.510 valid_rank_share=0.533 valid_accuracy=0.500
+[13:43:58] pilot_codebert_overfit seed=0: epoch 5/30 mean loss 0.6990 valid_auc=0.515 valid_rank_share=0.590 valid_accuracy=0.500
+[13:44:05] pilot_codebert_overfit seed=0: epoch 6/30 mean loss 0.7131 valid_auc=0.523 valid_rank_share=0.569 valid_accuracy=0.500
+[13:44:13] pilot_codebert_overfit seed=0: epoch 7/30 mean loss 0.6923 valid_auc=0.500 valid_rank_share=0.496 valid_accuracy=0.500
+[13:44:21] pilot_codebert_overfit seed=0: epoch 8/30 mean loss 0.7020 valid_auc=0.504 valid_rank_share=0.490 valid_accuracy=0.501
+[13:44:29] pilot_codebert_overfit seed=0: epoch 9/30 mean loss 0.6944 valid_auc=0.508 valid_rank_share=0.508 valid_accuracy=0.500
+[13:44:37] pilot_codebert_overfit seed=0: epoch 10/30 mean loss 0.6970 valid_auc=0.502 valid_rank_share=0.514 valid_accuracy=0.500
+[13:44:45] pilot_codebert_overfit seed=0: epoch 11/30 mean loss 0.7026 valid_auc=0.497 valid_rank_share=0.484 valid_accuracy=0.500
+[13:44:53] pilot_codebert_overfit seed=0: epoch 12/30 mean loss 0.6969 valid_auc=0.491 valid_rank_share=0.474 valid_accuracy=0.500
+[13:45:01] pilot_codebert_overfit seed=0: epoch 13/30 mean loss 0.6998 valid_auc=0.511 valid_rank_share=0.526 valid_accuracy=0.500
+[13:45:08] pilot_codebert_overfit seed=0: epoch 14/30 mean loss 0.7010 valid_auc=0.501 valid_rank_share=0.479 valid_accuracy=0.500
+[13:45:16] pilot_codebert_overfit seed=0: epoch 15/30 mean loss 0.6944 valid_auc=0.504 valid_rank_share=0.495 valid_accuracy=0.500
+[13:45:24] pilot_codebert_overfit seed=0: epoch 16/30 mean loss 0.6958 valid_auc=0.503 valid_rank_share=0.509 valid_accuracy=0.500
+[13:45:32] pilot_codebert_overfit seed=0: epoch 17/30 mean loss 0.6925 valid_auc=0.506 valid_rank_share=0.516 valid_accuracy=0.501
+[13:45:40] pilot_codebert_overfit seed=0: epoch 18/30 mean loss 0.6988 valid_auc=0.505 valid_rank_share=0.509 valid_accuracy=0.500
+[13:45:48] pilot_codebert_overfit seed=0: epoch 19/30 mean loss 0.6910 valid_auc=0.509 valid_rank_share=0.537 valid_accuracy=0.500
+[13:45:56] pilot_codebert_overfit seed=0: epoch 20/30 mean loss 0.6909 valid_auc=0.506 valid_rank_share=0.523 valid_accuracy=0.500
+[13:46:03] pilot_codebert_overfit seed=0: epoch 21/30 mean loss 0.6957 valid_auc=0.512 valid_rank_share=0.523 valid_accuracy=0.500
+[13:46:11] pilot_codebert_overfit seed=0: epoch 22/30 mean loss 0.6918 valid_auc=0.513 valid_rank_share=0.532 valid_accuracy=0.497
+[13:46:19] pilot_codebert_overfit seed=0: epoch 23/30 mean loss 0.7009 valid_auc=0.515 valid_rank_share=0.560 valid_accuracy=0.500
+[13:46:27] pilot_codebert_overfit seed=0: epoch 24/30 mean loss 0.6949 valid_auc=0.511 valid_rank_share=0.520 valid_accuracy=0.500
+[13:46:35] pilot_codebert_overfit seed=0: epoch 25/30 mean loss 0.6967 valid_auc=0.511 valid_rank_share=0.546 valid_accuracy=0.500
+[13:46:43] pilot_codebert_overfit seed=0: epoch 26/30 mean loss 0.6965 valid_auc=0.510 valid_rank_share=0.539 valid_accuracy=0.500
+[13:46:51] pilot_codebert_overfit seed=0: epoch 27/30 mean loss 0.6936 valid_auc=0.510 valid_rank_share=0.516 valid_accuracy=0.500
+[13:46:59] pilot_codebert_overfit seed=0: epoch 28/30 mean loss 0.6938 valid_auc=0.509 valid_rank_share=0.529 valid_accuracy=0.500
+[13:47:06] pilot_codebert_overfit seed=0: epoch 29/30 mean loss 0.6898 valid_auc=0.509 valid_rank_share=0.555 valid_accuracy=0.509
+[13:47:14] pilot_codebert_overfit seed=0: epoch 30/30 mean loss 0.7026 valid_auc=0.510 valid_rank_share=0.551 valid_accuracy=0.505
+[13:47:20] pilot_codebert_overfit seed=0: pilot done: valid AUC=0.510 pair_correct=0.021

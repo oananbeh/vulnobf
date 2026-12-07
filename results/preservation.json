@@ -1,0 +1,170 @@
+{
+ "train": {
+  "n_functions": 7568,
+  "ops": {
+   "rename": {
+    "changed": 7382,
+    "changed_rate": 0.9754228329809725,
+    "structural_ok": 7401,
+    "changed_and_structural_ok": 7309
+   },
+   "strenc": {
+    "changed": 4596,
+    "changed_rate": 0.607293868921776,
+    "structural_ok": 7401,
+    "changed_and_structural_ok": 4485
+   },
+   "deadcode": {
+    "changed": 7492,
+    "changed_rate": 0.9899577167019028,
+    "structural_ok": 7401,
+    "changed_and_structural_ok": 7401
+   },
+   "opaque": {
+    "changed": 7093,
+    "changed_rate": 0.9372357293868921,
+    "structural_ok": 7401,
+    "changed_and_structural_ok": 7013
+   },
+   "flatten": {
+    "changed": 7492,
+    "changed_rate": 0.9899577167019028,
+    "structural_ok": 7401,
+    "changed_and_structural_ok": 7401
+   },
+   "allops": {
+    "changed": 7547,
+    "changed_rate": 0.9972251585623678,
+    "structural_ok": 7401,
+    "changed_and_structural_ok": 7401
+   }
+  },
+  "n_pairs": 3784,
+  "pairing": {
+   "rows": 7578,
+   "pairs_in_file": 3789,
+   "commit_mismatch": 12,
+   "dropped": 5,
+   "dropped_pair_positions": [
+    2333,
+    2527,
+    2530,
+    2604,
+    3604
+   ],
+   "pairs_kept": 3784
+  }
+ },
+ "valid": {
+  "n_functions": 960,
+  "ops": {
+   "rename": {
+    "changed": 948,
+    "changed_rate": 0.9875,
+    "structural_ok": 946,
+    "changed_and_structural_ok": 944
+   },
+   "strenc": {
+    "changed": 585,
+    "changed_rate": 0.609375,
+    "structural_ok": 946,
+    "changed_and_structural_ok": 575
+   },
+   "deadcode": {
+    "changed": 952,
+    "changed_rate": 0.9916666666666667,
+    "structural_ok": 946,
+    "changed_and_structural_ok": 946
+   },
+   "opaque": {
+    "changed": 872,
+    "changed_rate": 0.9083333333333333,
+    "structural_ok": 946,
+    "changed_and_structural_ok": 868
+   },
+   "flatten": {
+    "changed": 952,
+    "changed_rate": 0.9916666666666667,
+    "structural_ok": 946,
+    "changed_and_structural_ok": 946
+   },
+   "allops": {
+    "changed": 958,
+    "changed_rate": 0.9979166666666667,
+    "structural_ok": 946,
+    "changed_and_structural_ok": 946
+   }
+  },
+  "n_pairs": 480,
+  "pairing": {
+   "rows": 960,
+   "pairs_in_file": 480,
+   "commit_mismatch": 0,
+   "dropped": 0,
+   "dropped_pair_positions": [],
+   "pairs_kept": 480
+  }
+ },
+ "test": {
+  "n_functions": 870,
+  "ops": {
+   "rename": {
+    "changed": 858,
+    "changed_rate": 0.9862068965517241,
+    "structural_ok": 858,
+    "changed_and_structural_ok": 850,
+    "standalone_compilable_originals": 0,
+    "compile_preserved": 0
+   },
+   "strenc": {
+    "changed": 563,
+    "changed_rate": 0.6471264367816092,
+    "structural_ok": 858,
+    "changed_and_structural_ok": 555,
+    "standalone_compilable_originals": 0,
+    "compile_preserved": 0
+   },
+   "deadcode": {
+    "changed": 866,
+    "changed_rate": 0.9954022988505747,
+    "structural_ok": 858,
+    "changed_and_structural_ok": 858,
+    "standalone_compilable_originals": 0,
+    "compile_preserved": 0
+   },
+   "opaque": {
+    "changed": 808,
+    "changed_rate": 0.9287356321839081,
+    "structural_ok": 858,
+    "changed_and_structural_ok": 804,
+    "standalone_compilable_originals": 0,
+    "compile_preserved": 0
+   },
+   "flatten": {
+    "changed": 866,
+    "changed_rate": 0.9954022988505747,
+    "structural_ok": 858,
+    "changed_and_structural_ok": 858,
+    "standalone_compilable_originals": 0,
+    "compile_preserved": 0
+   },
+   "allops": {
+    "changed": 868,
+    "changed_rate": 0.9977011494252873,
+    "structural_ok": 858,
+    "changed_and_structural_ok": 858,
+    "standalone_compilable_originals": 0,
+    "compile_preserved": 0
+   }
+  },
+  "n_pairs": 435,
+  "pairing": {
+   "rows": 870,
+   "pairs_in_file": 435,
+   "commit_mismatch": 2,
+   "dropped": 0,
+   "dropped_pair_positions": [],
+   "pairs_kept": 435
+  }
+ }
+}

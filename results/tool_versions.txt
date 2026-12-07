@@ -1,0 +1,5 @@
+Static analyser versions used for the reported runs (printed at the start of the static-analyser Slurm job,
+slurm_static_360472.log, 2026-10-01):
+flawfinder 2.0.20
+Cppcheck 2.18.1
+The per-run result files do not record these versions; the environment snapshot (pip freeze) does not list them.

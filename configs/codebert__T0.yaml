@@ -1,0 +1,5 @@
+condition: codebert__T0
+detector: encoder
+model_id: microsoft/codebert-base
+regime: T0
+train_ops: []

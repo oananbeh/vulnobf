@@ -1,0 +1,8 @@
+# SHA-256 of the processed data used for all reported runs. Regenerate with: python -m src.data.prepare [--split-mode random]
+# (verified 2026-11-30: regeneration from data/raw with the release code reproduces train/valid/test bit for bit for both settings)
+202d9d06fdfba72b138d532523487141f6cf8ed59315ba0ae8af7bb44e004554  data/processed/train.jsonl
+64d77ca1f6e82c37222347b8c6551e2dfaf2b9246f3759cdd10dcdf6bc0c12d7  data/processed/valid.jsonl
+b1165995fd2379c16c1ceba6eefb70ae1de1649e0a9b703fb0310d95d4cf1825  data/processed/test.jsonl
+d38233190e5747a434819cb0a7894821266994e48538954a63378a59c2b23434  data/processed_random/train.jsonl
+d78d95fc3f294691d100d68a8140b7aea9b04f02d539f0de1b1eb1e6c0c1d857  data/processed_random/valid.jsonl
+0258933ad33e7af17967cdc8b30ab6e68e64bdeb1597df90f5b7f11a7d59107e  data/processed_random/test.jsonl

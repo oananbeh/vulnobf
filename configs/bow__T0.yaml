@@ -1,0 +1,6 @@
+condition: bow__T0
+detector: bow
+regime: T0
+train_ops: []
+seeds:
+- 0

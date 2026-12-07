@@ -1,0 +1,2 @@
+[18:56:32] cppcheck__static seed=0: cppcheck: 10927 unique texts over 18270 evaluations
+[18:57:15] cppcheck__static seed=0: done in 42s; clean F1=0.385 pair_correct=0.014

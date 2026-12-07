@@ -1,0 +1,162 @@
+{
+ "refit_clean": {
+  "pairs": 435,
+  "wins": 318.0,
+  "ties": 19.0,
+  "losses": 98.0,
+  "rank_share": 0.7528735632183908,
+  "pair_correct": 0.10344827586206896,
+  "pair_correct_n": 45.0
+ },
+ "stored_clean": {
+  "pairs": 435,
+  "wins": 320,
+  "ties": 19,
+  "losses": 96,
+  "rank_share": 0.7574712643678161,
+  "pair_correct": 0.10114942528735632,
+  "pair_correct_n": 44
+ },
+ "max_abs_score_diff_refit_vs_stored": 16.085211036319286,
+ "matched_seed": {
+  "rename": {
+   "pairs": 435,
+   "wins": 317.0,
+   "ties": 19.0,
+   "losses": 99.0,
+   "rank_share": 0.7505747126436781,
+   "pair_correct": 0.10804597701149425,
+   "pair_correct_n": 47.0
+  },
+  "strenc": {
+   "pairs": 435,
+   "wins": 286.0,
+   "ties": 19.0,
+   "losses": 130.0,
+   "rank_share": 0.6793103448275862,
+   "pair_correct": 0.05517241379310345,
+   "pair_correct_n": 24.0
+  },
+  "deadcode": {
+   "pairs": 435,
+   "wins": 323.0,
+   "ties": 19.0,
+   "losses": 93.0,
+   "rank_share": 0.764367816091954,
+   "pair_correct": 0.08275862068965517,
+   "pair_correct_n": 36.0
+  },
+  "opaque": {
+   "pairs": 435,
+   "wins": 287.0,
+   "ties": 19.0,
+   "losses": 129.0,
+   "rank_share": 0.6816091954022988,
+   "pair_correct": 0.0896551724137931,
+   "pair_correct_n": 39.0
+  },
+  "flatten": {
+   "pairs": 435,
+   "wins": 318.0,
+   "ties": 19.0,
+   "losses": 98.0,
+   "rank_share": 0.7528735632183908,
+   "pair_correct": 0.10344827586206896,
+   "pair_correct_n": 45.0
+  },
+  "allops": {
+   "pairs": 435,
+   "wins": 265.0,
+   "ties": 19.0,
+   "losses": 151.0,
+   "rank_share": 0.6310344827586207,
+   "pair_correct": 0.06206896551724138,
+   "pair_correct_n": 27.0
+  }
+ },
+ "independent_seed": {
+  "rename": {
+   "pairs": 435,
+   "wins": 319,
+   "ties": 19,
+   "losses": 97,
+   "rank_share": 0.7551724137931034,
+   "pair_correct": 0.1103448275862069,
+   "pair_correct_n": 48
+  },
+  "strenc": {
+   "pairs": 435,
+   "wins": 279,
+   "ties": 19,
+   "losses": 137,
+   "rank_share": 0.6632183908045977,
+   "pair_correct": 0.04827586206896552,
+   "pair_correct_n": 21
+  },
+  "deadcode": {
+   "pairs": 435,
+   "wins": 304,
+   "ties": 3,
+   "losses": 128,
+   "rank_share": 0.7022988505747126,
+   "pair_correct": 0.09195402298850575,
+   "pair_correct_n": 40
+  },
+  "opaque": {
+   "pairs": 435,
+   "wins": 251,
+   "ties": 4,
+   "losses": 180,
+   "rank_share": 0.5816091954022988,
+   "pair_correct": 0.13333333333333333,
+   "pair_correct_n": 58
+  },
+  "flatten": {
+   "pairs": 435,
+   "wins": 320,
+   "ties": 19,
+   "losses": 96,
+   "rank_share": 0.7574712643678161,
+   "pair_correct": 0.10114942528735632,
+   "pair_correct_n": 44
+  },
+  "allops": {
+   "pairs": 435,
+   "wins": 231,
+   "ties": 1,
+   "losses": 203,
+   "rank_share": 0.532183908045977,
+   "pair_correct": 0.07816091954022988,
+   "pair_correct_n": 34
+  }
+ },
+ "ablation": {
+  "comments_whitespace_stripped": {
+   "pairs": 435,
+   "wins": 312.0,
+   "ties": 20.0,
+   "losses": 103.0,
+   "rank_share": 0.7402298850574712,
+   "pair_correct": 0.09655172413793103,
+   "pair_correct_n": 42.0
+  },
+  "locals_canonicalized_N1": {
+   "pairs": 435,
+   "wins": 298.0,
+   "ties": 20.0,
+   "losses": 117.0,
+   "rank_share": 0.7080459770114943,
+   "pair_correct": 0.10574712643678161,
+   "pair_correct_n": 46.0
+  },
+  "keywords_punct_numbers_only": {
+   "pairs": 435,
+   "wins": 276.0,
+   "ties": 23.0,
+   "losses": 136.0,
+   "rank_share": 0.6609195402298851,
+   "pair_correct": 0.0735632183908046,
+   "pair_correct_n": 32.0
+  }
+ }
+}

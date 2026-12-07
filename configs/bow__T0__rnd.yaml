@@ -1,0 +1,8 @@
+condition: bow__T0__rnd
+detector: bow
+regime: T0
+train_ops: []
+seeds:
+- 0
+data:
+  processed_dir: data/processed_random

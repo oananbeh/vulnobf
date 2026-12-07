@@ -1,0 +1,353 @@
+{
+ "condition": "unixcoder__T0__pilot30",
+ "seed": 1,
+ "config": {
+  "data": {
+   "repo": "colin/PrimeVul",
+   "processed_dir": "data/processed"
+  },
+  "obfuscation": {
+   "seed": 0
+  },
+  "seeds": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "encoder": {
+   "max_len": 512,
+   "batch_size": 16,
+   "eval_batch_size": 64,
+   "lr": 2e-05,
+   "weight_decay": 0.01,
+   "epochs": 30,
+   "warmup_ratio": 0.06,
+   "grad_clip": 1.0,
+   "fp16": true,
+   "input_mode": "head",
+   "max_chunks": 4,
+   "grad_accum": 1,
+   "eval_each_epoch": true
+  },
+  "bow": {
+   "min_df": 2,
+   "max_features": 50000,
+   "C": 1.0,
+   "max_iter": 2000
+  },
+  "llm": {
+   "model_id": "Qwen/Qwen2.5-Coder-7B-Instruct",
+   "quantize": "4bit",
+   "max_code_tokens": 2048,
+   "batch_size": 4
+  },
+  "smoke_overrides": {
+   "encoder": {
+    "epochs": 1,
+    "batch_size": 4,
+    "eval_batch_size": 8,
+    "max_len": 128
+   },
+   "llm": {
+    "model_id": "Qwen/Qwen2.5-Coder-0.5B-Instruct",
+    "quantize": "none",
+    "batch_size": 2,
+    "max_code_tokens": 384
+   }
+  },
+  "condition": "unixcoder__T0__pilot30",
+  "detector": "encoder",
+  "model_id": "microsoft/unixcoder-base",
+  "regime": "T0",
+  "train_ops": []
+ },
+ "config_hash": "453a24dc7f9375cf",
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 0.7110460686633249,
+   "valid_auc": 0.5047026909722222,
+   "valid_rank_share": 0.565625,
+   "valid_accuracy": 0.5
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.7041761092605349,
+   "valid_auc": 0.5359917534722223,
+   "valid_rank_share": 0.6645833333333333,
+   "valid_accuracy": 0.5208333333333334
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.698728095023375,
+   "valid_auc": 0.5459830729166666,
+   "valid_rank_share": 0.6583333333333333,
+   "valid_accuracy": 0.5104166666666666
+  },
+  {
+   "epoch": 4,
+   "train_loss": 0.6971827151911455,
+   "valid_auc": 0.5496202256944445,
+   "valid_rank_share": 0.6614583333333334,
+   "valid_accuracy": 0.534375
+  },
+  {
+   "epoch": 5,
+   "train_loss": 0.6973319553925673,
+   "valid_auc": 0.5568033854166666,
+   "valid_rank_share": 0.6489583333333333,
+   "valid_accuracy": 0.5104166666666666
+  },
+  {
+   "epoch": 6,
+   "train_loss": 0.6943955556282786,
+   "valid_auc": 0.5607595486111111,
+   "valid_rank_share": 0.6635416666666667,
+   "valid_accuracy": 0.5041666666666667
+  },
+  {
+   "epoch": 7,
+   "train_loss": 0.6935050133418835,
+   "valid_auc": 0.5629904513888889,
+   "valid_rank_share": 0.646875,
+   "valid_accuracy": 0.515625
+  },
+  {
+   "epoch": 8,
+   "train_loss": 0.6910344799527658,
+   "valid_auc": 0.5763780381944444,
+   "valid_rank_share": 0.6208333333333333,
+   "valid_accuracy": 0.534375
+  },
+  {
+   "epoch": 9,
+   "train_loss": 0.6788133622223933,
+   "valid_auc": 0.5745551215277778,
+   "valid_rank_share": 0.6114583333333333,
+   "valid_accuracy": 0.5395833333333333
+  },
+  {
+   "epoch": 10,
+   "train_loss": 0.6595249564148659,
+   "valid_auc": 0.5807790798611111,
+   "valid_rank_share": 0.6177083333333333,
+   "valid_accuracy": 0.5479166666666667
+  },
+  {
+   "epoch": 11,
+   "train_loss": 0.6357946293802644,
+   "valid_auc": 0.5810069444444445,
+   "valid_rank_share": 0.5927083333333333,
+   "valid_accuracy": 0.5572916666666666
+  },
+  {
+   "epoch": 12,
+   "train_loss": 0.6029048905438147,
+   "valid_auc": 0.5749826388888889,
+   "valid_rank_share": 0.6114583333333333,
+   "valid_accuracy": 0.5364583333333334
+  },
+  {
+   "epoch": 13,
+   "train_loss": 0.5740343859029371,
+   "valid_auc": 0.5758767361111111,
+   "valid_rank_share": 0.584375,
+   "valid_accuracy": 0.55
+  },
+  {
+   "epoch": 14,
+   "train_loss": 0.5420559932641197,
+   "valid_auc": 0.5788736979166668,
+   "valid_rank_share": 0.590625,
+   "valid_accuracy": 0.54375
+  },
+  {
+   "epoch": 15,
+   "train_loss": 0.5169413469684553,
+   "valid_auc": 0.5759288194444445,
+   "valid_rank_share": 0.5760416666666667,
+   "valid_accuracy": 0.5520833333333334
+  },
+  {
+   "epoch": 16,
+   "train_loss": 0.4894483965244656,
+   "valid_auc": 0.5815125868055555,
+   "valid_rank_share": 0.5822916666666667,
+   "valid_accuracy": 0.546875
+  },
+  {
+   "epoch": 17,
+   "train_loss": 0.4554382297692793,
+   "valid_auc": 0.5752408854166666,
+   "valid_rank_share": 0.5791666666666667,
+   "valid_accuracy": 0.55
+  },
+  {
+   "epoch": 18,
+   "train_loss": 0.44247739751041565,
+   "valid_auc": 0.5792664930555556,
+   "valid_rank_share": 0.5677083333333334,
+   "valid_accuracy": 0.55625
+  },
+  {
+   "epoch": 19,
+   "train_loss": 0.4205393003453412,
+   "valid_auc": 0.5751106770833333,
+   "valid_rank_share": 0.5614583333333333,
+   "valid_accuracy": 0.5447916666666667
+  },
+  {
+   "epoch": 20,
+   "train_loss": 0.40265580884182933,
+   "valid_auc": 0.5763346354166667,
+   "valid_rank_share": 0.5572916666666666,
+   "valid_accuracy": 0.553125
+  },
+  {
+   "epoch": 21,
+   "train_loss": 0.39128478191178645,
+   "valid_auc": 0.5837521701388889,
+   "valid_rank_share": 0.5729166666666666,
+   "valid_accuracy": 0.5541666666666667
+  },
+  {
+   "epoch": 22,
+   "train_loss": 0.3774503013768861,
+   "valid_auc": 0.5847048611111112,
+   "valid_rank_share": 0.5552083333333333,
+   "valid_accuracy": 0.5510416666666667
+  },
+  {
+   "epoch": 23,
+   "train_loss": 0.36623836187429204,
+   "valid_auc": 0.5816992187500001,
+   "valid_rank_share": 0.559375,
+   "valid_accuracy": 0.55625
+  },
+  {
+   "epoch": 24,
+   "train_loss": 0.3559830112670239,
+   "valid_auc": 0.5777105034722223,
+   "valid_rank_share": 0.553125,
+   "valid_accuracy": 0.5447916666666667
+  },
+  {
+   "epoch": 25,
+   "train_loss": 0.34825179877102247,
+   "valid_auc": 0.5795855034722223,
+   "valid_rank_share": 0.58125,
+   "valid_accuracy": 0.5479166666666667
+  },
+  {
+   "epoch": 26,
+   "train_loss": 0.3325859973173644,
+   "valid_auc": 0.5828602430555555,
+   "valid_rank_share": 0.565625,
+   "valid_accuracy": 0.5510416666666667
+  },
+  {
+   "epoch": 27,
+   "train_loss": 0.33374196178344795,
+   "valid_auc": 0.5805447048611111,
+   "valid_rank_share": 0.565625,
+   "valid_accuracy": 0.5510416666666667
+  },
+  {
+   "epoch": 28,
+   "train_loss": 0.31535729770617554,
+   "valid_auc": 0.5839605034722222,
+   "valid_rank_share": 0.5666666666666667,
+   "valid_accuracy": 0.5479166666666667
+  },
+  {
+   "epoch": 29,
+   "train_loss": 0.3050800876624992,
+   "valid_auc": 0.5821679687500001,
+   "valid_rank_share": 0.5666666666666667,
+   "valid_accuracy": 0.5541666666666667
+  },
+  {
+   "epoch": 30,
+   "train_loss": 0.3056568964985032,
+   "valid_auc": 0.5856054687500001,
+   "valid_rank_share": 0.565625,
+   "valid_accuracy": 0.5520833333333334
+  }
+ ],
+ "valid_clean": {
+  "n": 960,
+  "n_pairs": 480,
+  "tp": 264,
+  "fp": 214,
+  "fn": 216,
+  "tn": 266,
+  "accuracy": 0.5520833333333334,
+  "precision": 0.5523012552301255,
+  "recall": 0.55,
+  "f1": 0.5511482254697286,
+  "auc": 0.5856054687500001,
+  "pair_correct": 0.16041666666666668,
+  "pair_both_vuln": 0.38958333333333334,
+  "pair_both_benign": 0.39375,
+  "pair_reverse": 0.05625,
+  "pair_counts": {
+   "correct": 77,
+   "both_vuln": 187,
+   "both_benign": 189,
+   "reverse": 27,
+   "total": 480
+  }
+ },
+ "wall_time_sec": 2914.17,
+ "smoke": false,
+ "test_split_read": false,
+ "checkpoint": {
+  "dir": "encoder_training_pilot/ckpt_pilot/unixcoder__T0__pilot30/seed_1",
+  "epochs": 30,
+  "valid_auc_by_epoch": [
+   0.5047026909722222,
+   0.5359917534722223,
+   0.5459830729166666,
+   0.5496202256944445,
+   0.5568033854166666,
+   0.5607595486111111,
+   0.5629904513888889,
+   0.5763780381944444,
+   0.5745551215277778,
+   0.5807790798611111,
+   0.5810069444444445,
+   0.5749826388888889,
+   0.5758767361111111,
+   0.5788736979166668,
+   0.5759288194444445,
+   0.5815125868055555,
+   0.5752408854166666,
+   0.5792664930555556,
+   0.5751106770833333,
+   0.5763346354166667,
+   0.5837521701388889,
+   0.5847048611111112,
+   0.5816992187500001,
+   0.5777105034722223,
+   0.5795855034722223,
+   0.5828602430555555,
+   0.5805447048611111,
+   0.5839605034722222,
+   0.5821679687500001,
+   0.5856054687500001
+  ],
+  "n_auc_calls": 31,
+  "auc_calls_consistent": true,
+  "final_epoch": 30,
+  "final_valid_auc": 0.5856054687500001,
+  "files": {
+   "final/config.json": "f2cee0b18b9be07b78a3b6fbc8c60971821881f7c40f1552e4d4ccc29b4427aa",
+   "final/model.safetensors": "2109c0e29edff1ca962ea1451d5d1c617c1fcc71820275611bb3f6634cd4d75d"
+  },
+  "best_valid_auc_epoch": 30,
+  "best_valid_auc": 0.5856054687500001,
+  "best_val_note": "best validation AUC is the last epoch; final/ is the best-validation checkpoint"
+ }
+}

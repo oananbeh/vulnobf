@@ -1,0 +1,5 @@
+info: commit mismatches train/valid/test = [12, 0, 2]
+PASSED 425  FAILED 0  NOT CHECKED 3
+NOT CHECKED: Holm-adjusted p values quoted for the ranking share (post hoc): checked in verify_statistics.py, which recomputes them from per-pair outcomes (two-sided percentile bootstrap, Holm over six operators); not checked by this script
+NOT CHECKED: Tables rq1, rq1stats, rq2, rq3 and tab:rq4: checked in verify_statistics.py (tab:rq4 against results/preservation.json, which is the stored output of the original semantics-preservation audit and is not re-measured here)
+NOT CHECKED: Fig 1 (study design diagram): no numeric content to check

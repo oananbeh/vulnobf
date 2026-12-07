@@ -1,0 +1,287 @@
+<project>/.venv/lib64/python3.11/site-packages/transformers/tokenization_utils_base.py:1601: FutureWarning: `clean_up_tokenization_spaces` was not set. It will be set to `True` by default. This behavior will be depracted in transformers v4.45, and will be then set to `False` by default. For more details check this issue: https://github.com/huggingface/transformers/issues/31884
+  warnings.warn(
+<project>/.venv/lib64/python3.11/site-packages/sklearn/linear_model/_logistic.py:469: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+{
+ "setting": "random",
+ "n_test_pairs": 470,
+ "edit_codebert": {
+  "tokenizer": "model",
+  "changed_tokens_median": 21.5,
+  "changed_tokens_p90": 120.20000000000005,
+  "share_edit_le_5_tokens": 0.13829787234042554,
+  "share_identical_in_512_window": 0.3468085106382979,
+  "share_first_diff_beyond_510": 0.3468085106382979
+ },
+ "edit_unixcoder": {
+  "tokenizer": "model",
+  "changed_tokens_median": 21.5,
+  "changed_tokens_p90": 120.20000000000005,
+  "share_edit_le_5_tokens": 0.13829787234042554,
+  "share_identical_in_512_window": 0.2936170212765957,
+  "share_first_diff_beyond_510": 0.2936170212765957
+ },
+ "function_length_regex_tokens": {
+  "median": 489.5,
+  "p90": 2172.3000000000006,
+  "share_over_510": 0.4829787234042553
+ },
+ "length_only_auc": 0.48613173381620645,
+ "share_patched_longer_than_vuln": 0.823404255319149,
+ "project_overlap_test_in_train": 0.9276595744680851,
+ "bow_top_vulnerable_tokens": [
+  [
+   "sprintf",
+   0.987
+  ],
+  [
+   "there",
+   0.587
+  ],
+  [
+   "c1",
+   0.571
+  ],
+  [
+   "tmpretval",
+   0.48
+  ],
+  [
+   "Tensor",
+   0.444
+  ],
+  [
+   "shape",
+   0.442
+  ],
+  [
+   "int32",
+   0.436
+  ],
+  [
+   "flat_t",
+   0.435
+  ],
+  [
+   "g_ntohl",
+   0.426
+  ],
+  [
+   "ps_tu",
+   0.418
+  ],
+  [
+   "until",
+   0.416
+  ],
+  [
+   "lastrow",
+   0.411
+  ],
+  [
+   "message_len",
+   0.41
+  ],
+  [
+   "strncpy",
+   0.408
+  ],
+  [
+   "offsets",
+   0.407
+  ],
+  [
+   "curr",
+   0.397
+  ],
+  [
+   "copy_from_user",
+   0.397
+  ],
+  [
+   "ja3_str",
+   0.38
+  ],
+  [
+   "stop",
+   0.379
+  ],
+  [
+   "Stream_Seek",
+   0.374
+  ],
+  [
+   "always",
+   0.371
+  ],
+  [
+   "OFF",
+   0.37
+  ],
+  [
+   "num_values",
+   0.368
+  ],
+  [
+   "Stream_Free",
+   0.366
+  ],
+  [
+   "sparse",
+   0.365
+  ]
+ ],
+ "bow_top_benign_tokens": [
+  [
+   "overflow",
+   -0.85
+  ],
+  [
+   "TF_LITE_ENSURE",
+   -0.825
+  ],
+  [
+   "PerceptibleReciprocal",
+   -0.77
+  ],
+  [
+   "invalid",
+   -0.767
+  ],
+  [
+   "kfree",
+   -0.747
+  ],
+  [
+   "ENODEV",
+   -0.713
+  ],
+  [
+   "must",
+   -0.662
+  ],
+  [
+   "InvalidArgument",
+   -0.659
+  ],
+  [
+   "MIN",
+   -0.652
+  ],
+  [
+   "inputs",
+   -0.621
+  ],
+  [
+   "avoid",
+   -0.607
+  ],
+  [
+   "zero",
+   -0.602
+  ],
+  [
+   "NumElements",
+   -0.601
+  ],
+  [
+   "failure",
+   -0.59
+  ],
+  [
+   "`",
+   -0.588
+  ],
+  [
+   "memset",
+   -0.572
+  ],
+  [
+   "https",
+   -0.551
+  ],
+  [
+   "too",
+   -0.545
+  ],
+  [
+   "x534e4554",
+   -0.545
+  ],
+  [
+   "Invalid",
+   -0.538
+  ],
+  [
+   ">=",
+   -0.534
+  ],
+  [
+   "OP_REQUIRES",
+   -0.527
+  ],
+  [
+   "SplObjectStorage",
+   -0.518
+  ],
+  [
+   "Stream_SafeSeek",
+   -0.516
+  ],
+  [
+   "UINT32_MAX",
+   -0.515
+  ]
+ ],
+ "bow_share_identifier_in_top400": 0.965,
+ "bow_pair_gap_equals_edit_tokens": 1.0,
+ "bow_pairs_gap_positive": 0.6957446808510638,
+ "bow_gap_median_abs": 0.31026167825738815,
+ "detectors": {
+  "bow": {
+   "pairs": 470,
+   "share_same_label_in_pair": 0.874468085106383,
+   "share_identical_score_in_pair": 0.029787234042553193,
+   "share_vuln_scored_higher": 0.7106382978723405,
+   "spearman_abs_gap_vs_edit_size": 0.5638913011897936,
+   "auc_by_length_tercile": [
+    0.5673363995804083,
+    0.5610437641257449,
+    0.5366013071895425
+   ],
+   "auc_overall": 0.5507288365776369
+  },
+  "codebert_v1": {
+   "pairs": 470,
+   "share_same_label_in_pair": 0.9617021276595744,
+   "share_identical_score_in_pair": 0.3468085106382979,
+   "share_vuln_scored_higher": 0.6202127659574468,
+   "spearman_abs_gap_vs_edit_size": 0.17506913554253556,
+   "auc_by_length_tercile": [
+    0.5348180424433148,
+    0.5539552085473598,
+    0.5220383986928104
+   ],
+   "auc_overall": 0.5358035310095066
+  },
+  "unixcoder_v1": {
+   "pairs": 470,
+   "share_same_label_in_pair": 0.9531914893617022,
+   "share_identical_score_in_pair": 0.2936170212765957,
+   "share_vuln_scored_higher": 0.6680851063829787,
+   "spearman_abs_gap_vs_edit_size": 0.21829925234346337,
+   "auc_by_length_tercile": [
+    0.5347776970870652,
+    0.564906513252517,
+    0.5292075163398693
+   ],
+   "auc_overall": 0.5411792666364871
+  },
+  "codebert_v2": {
+   "pairs"

@@ -1,0 +1,11 @@
+condition: flawfinder__static__rnd
+detector: static
+regime: static
+train_ops: []
+seeds:
+- 0
+static:
+  minlevel: 1
+  tool: flawfinder
+data:
+  processed_dir: data/processed_random

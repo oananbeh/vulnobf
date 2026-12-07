@@ -1,0 +1,12 @@
+[19:15:51] unixcoder__Tho_deadcode__v2__rnd seed=2: mode=head max_chunks=1 lr=2e-05 epochs=10 batch=16 accum=1 train_n=7518; tokenizing training variants: ['clean', 'rename', 'strenc', 'opaque', 'flatten']
+[19:19:37] unixcoder__Tho_deadcode__v2__rnd seed=2: epoch 1/10 mean loss 0.7083 valid_auc=0.523 valid_rank_share=0.612 valid_accuracy=0.505
+[19:21:13] unixcoder__Tho_deadcode__v2__rnd seed=2: epoch 2/10 mean loss 0.7018 valid_auc=0.535 valid_rank_share=0.647 valid_accuracy=0.514
+[19:22:48] unixcoder__Tho_deadcode__v2__rnd seed=2: epoch 3/10 mean loss 0.6979 valid_auc=0.551 valid_rank_share=0.624 valid_accuracy=0.500
+[19:24:24] unixcoder__Tho_deadcode__v2__rnd seed=2: epoch 4/10 mean loss 0.6962 valid_auc=0.550 valid_rank_share=0.621 valid_accuracy=0.535
+[19:26:00] unixcoder__Tho_deadcode__v2__rnd seed=2: epoch 5/10 mean loss 0.6954 valid_auc=0.556 valid_rank_share=0.648 valid_accuracy=0.500
+[19:27:35] unixcoder__Tho_deadcode__v2__rnd seed=2: epoch 6/10 mean loss 0.6927 valid_auc=0.559 valid_rank_share=0.636 valid_accuracy=0.535
+[19:29:11] unixcoder__Tho_deadcode__v2__rnd seed=2: epoch 7/10 mean loss 0.6909 valid_auc=0.562 valid_rank_share=0.643 valid_accuracy=0.533
+[19:30:46] unixcoder__Tho_deadcode__v2__rnd seed=2: epoch 8/10 mean loss 0.6887 valid_auc=0.565 valid_rank_share=0.618 valid_accuracy=0.544
+[19:32:21] unixcoder__Tho_deadcode__v2__rnd seed=2: epoch 9/10 mean loss 0.6843 valid_auc=0.571 valid_rank_share=0.604 valid_accuracy=0.554
+[19:33:57] unixcoder__Tho_deadcode__v2__rnd seed=2: epoch 10/10 mean loss 0.6782 valid_auc=0.573 valid_rank_share=0.606 valid_accuracy=0.550
+[19:36:05] unixcoder__Tho_deadcode__v2__rnd seed=2: done in 1219s; clean F1=0.565 pair_correct=0.087

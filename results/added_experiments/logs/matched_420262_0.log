@@ -1,0 +1,141 @@
+Mon Nov 30 01:37:59 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.178.04             Driver Version: 580.178.04     CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  Tesla V100-PCIE-16GB           On  |   00000000:3D:00.0 Off |                    0 |
+| N/A   39C    P0             46W /  250W |    5852MiB /  16384MiB |     52%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+|   1  Tesla V100-PCIE-16GB           On  |   00000000:3E:00.0 Off |                    0 |
+| N/A   27C    P0             25W /  250W |       0MiB /  16384MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+|   2  Tesla V100-PCIE-16GB           On  |   00000000:88:00.0 Off |                    0 |
+| N/A   39C    P0             43W /  250W |    4702MiB /  16384MiB |     49%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+|   3  Tesla V100-PCIE-16GB           On  |   00000000:89:00.0 Off |                    0 |
+| N/A   40C    P0             44W /  250W |    5592MiB /  16384MiB |     41%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|    0   N/A  N/A         2560592      C   ...tan/miniconda3/bin/python3.13       5848MiB |
+|    2   N/A  N/A         2560592      C   ...tan/miniconda3/bin/python3.13       4698MiB |
+|    3   N/A  N/A         2560592      C   ...tan/miniconda3/bin/python3.13       5588MiB |
++-----------------------------------------------------------------------------------------+
+Architecture:        x86_64
+CPU op-mode(s):      32-bit, 64-bit
+Byte Order:          Little Endian
+CPU(s):              48
+On-line CPU(s) list: 0-47
+Thread(s) per core:  1
+Core(s) per socket:  24
+Socket(s):           2
+NUMA node(s):        2
+Vendor ID:           GenuineIntel
+CPU family:          6
+Model:               85
+Model name:          Intel(R) Xeon(R) Platinum 8160 CPU @ 2.10GHz
+Stepping:            4
+CPU MHz:             3563.007
+CPU max MHz:         3700.0000
+CPU min MHz:         1000.0000
+BogoMIPS:            4200.00
+L1d cache:           32K
+L1i cache:           32K
+Build Dependencies:
+  blas:
+    detection method: pkgconfig
+    found: true
+    include directory: /usr/local/include
+    lib directory: /usr/local/lib
+    name: openblas64
+    openblas configuration: USE_64BITINT=1 DYNAMIC_ARCH=1 DYNAMIC_OLDER= NO_CBLAS=
+      NO_LAPACK= NO_LAPACKE= NO_AFFINITY=1 USE_OPENMP= HASWELL MAX_THREADS=2
+    pc file directory: /usr/local/lib/pkgconfig
+    version: 0.3.23.dev
+  lapack:
+    detection method: internal
+    found: true
+    include directory: unknown
+    lib directory: unknown
+    name: dep140213194937296
+    openblas configuration: unknown
+    pc file directory: unknown
+    version: 1.26.4
+Compilers:
+  c:
+    args: -fno-strict-aliasing
+    commands: cc
+    linker: ld.bfd
+    linker args: -Wl,--strip-debug, -fno-strict-aliasing
+    name: gcc
+    version: 10.2.1
+  c++:
+    commands: c++
+    linker: ld.bfd
+    linker args: -Wl,--strip-debug
+    name: gcc
+    version: 10.2.1
+  cython:
+    commands: cython
+    linker: cython
+    name: cython
+    version: 3.0.8
+Machine Information:
+/path/to/vulnobf/.venv/lib64/python3.11/site-packages/transformers/tokenization_utils_base.py:1601: FutureWarning: `clean_up_tokenization_spaces` was not set. It will be set to `True` by default. This behavior will be depracted in transformers v4.45, and will be then set to `False` by default. For more details check this issue: https://github.com/huggingface/transformers/issues/31884
+  warnings.warn(
+OK    package torch 2.4.1 (pinned 2.4.1)
+OK    package transformers 4.44.2 (pinned 4.44.2)
+OK    package scikit-learn 1.5.2 (pinned 1.5.2)
+OK    package scipy 1.14.1 (pinned 1.14.1)
+OK    package numpy 1.26.4 (pinned 1.26.4)
+OK    package pandas 2.2.2 (pinned 2.2.2)
+OK    package huggingface_hub 0.24.6 (pinned 0.24.6)
+OK    package PyYAML 6.0.2 (pinned 6.0.2)
+OK    python 3.11.13 (original runs: 3.11.13)
+OK    gpu Tesla V100-PCIE-16GB 15.8 GiB, 1 visible
+OK    gpu fp16 matmul 
+OK    train.jsonl rows 7568 (expected 7568)
+OK    train.jsonl sha256[:16] 202d9d06fdfba72b (working copy 202d9d06fdfba72b); a mismatch means the data were rebuilt differently: record it, do not ignore it
+OK    valid.jsonl rows 960 (expected 960)
+OK    valid.jsonl sha256[:16] 64d77ca1f6e82c37 (working copy 64d77ca1f6e82c37); a mismatch means the data were rebuilt differently: record it, do not ignore it
+OK    test.jsonl rows 870 (expected 870)
+OK    test.jsonl sha256[:16] b1165995fd2379c1 (working copy b1165995fd2379c1); a mismatch means the data were rebuilt differently: record it, do not ignore it
+OK    results/revisions.lock.json 5 pins
+OK    offline weights microsoft/codebert-base@3b0952fe tokenizer RobertaTokenizerFast vocab 50265; weights cached=True
+OK    offline weights microsoft/unixcoder-base@5604afdc tokenizer RobertaTokenizerFast vocab 51416; weights cached=True
+OK    free disk 17956 GiB (need about 25: ~5 GiB matched + ~4 GiB pilot checkpoints + logs)
+OK    writable matched_edit_encoders 
+OK    writable encoder_training_pilot 
+
+0 FAIL, 0 WARN
+/path/to/vulnobf/.venv/lib64/python3.11/site-packages/transformers/tokenization_utils_base.py:1601: FutureWarning: `clean_up_tokenization_spaces` was not set. It will be set to `True` by default. This behavior will be depracted in transformers v4.45, and will be then set to `False` by default. For more details check this issue: https://github.com/huggingface/transformers/issues/31884
+  warnings.warn(
+Some weights of RobertaForSequenceClassification were not initialized from the model checkpoint at microsoft/codebert-base and are newly initialized: ['classifier.dense.bias', 'classifier.dense.weight', 'classifier.out_proj.bias', 'classifier.out_proj.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+[01:38:35] codebert__T0__v2 seed=0: mode=head max_chunks=1 lr=2e-05 epochs=10 batch=16 accum=1 train_n=7568; tokenizing training variants: ['clean']
+/path/to/vulnobf/src/models/encoder.py:80: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = torch.cuda.amp.GradScaler(enabled=use_amp)
+You're using a RobertaTokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.
+[01:40:40] codebert__T0__v2 seed=0: epoch 1/10 mean loss 0.6982 valid_auc=0.524 valid_rank_share=0.640 valid_accuracy=0.500
+[01:42:17] codebert__T0__v2 seed=0: epoch 2/10 mean loss 0.6965 valid_auc=0.533 valid_rank_share=0.635 valid_accuracy=0.500
+[01:43:54] codebert__T0__v2 seed=0: epoch 3/10 mean loss 0.6957 valid_auc=0.536 valid_rank_share=0.637 valid_accuracy=0.500
+[01:45:31] codebert__T0__v2 seed=0: epoch 4/10 mean loss 0.6943 valid_auc=0.539 valid_rank_share=0.631 valid_accuracy=0.520
+[01:47:08] codebert__T0__v2 seed=0: epoch 5/10 mean loss 0.6943 valid_auc=0.549 valid_rank_share=0.610 valid_accuracy=0.500
+[01:48:45] codebert__T0__v2 seed=0: epoch 6/10 mean loss 0.6944 valid_auc=0.549 valid_rank_share=0.656 valid_accuracy=0.518
+[01:50:21] codebert__T0__v2 seed=0: epoch 7/10 mean loss 0.6911 valid_auc=0.549 valid_rank_share=0.635 valid_accuracy=0.533
+[01:51:58] codebert__T0__v2 seed=0: epoch 8/10 mean loss 0.6896 valid_auc=0.554 valid_rank_share=0.642 valid_accuracy=0.542
+[01:53:35] codebert__T0__v2 seed=0: epoch 9/10 mean loss 0.6845 valid_auc=0.550 valid_rank_share=0.624 valid_accuracy=0.537
+[01:55:12] codebert__T0__v2 seed=0: epoch 10/10 mean loss 0.6805 valid_auc=0.555 valid_rank_share=0.613 valid_accuracy=0.537
+[01:56:43] codebert__T0__v2 seed=0: checkpoints written to matched_edit_encoders/ckpt/codebert__T0__v2/seed_0: best-validation epoch 10 (AUC 0.5545551215277778), auc calls consistent=True
+[01:56:44] codebert__T0__v2 seed=0: done

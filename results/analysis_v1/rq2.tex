@@ -1,0 +1,21 @@
+\begin{table}[t]
+\caption{Pair-correct rate on the held-out operator for three training regimes.}
+\label{tab:rq2}
+\centering
+\begin{tabular}{llrrrrr}
+\hline
+Encoder & Held-out & T0 & Held-out & All & $\Delta$ [95\% CI] & $p$ (Holm) \\
+\hline
+codebert & rename & 0.019 ± 0.017 & 0.027 ± 0.021 & 0.010 ± 0.020 & +0.008 [+0.000, +0.016] & 1.000 \\
+codebert & strenc & 0.017 ± 0.016 & 0.014 ± 0.018 & 0.007 ± 0.013 & -0.003 [-0.009, +0.003] & 1.000 \\
+codebert & deadcode & 0.022 ± 0.020 & 0.002 ± 0.003 & 0.006 ± 0.013 & -0.020 [-0.027, -0.013] & 1.000 \\
+codebert & opaque & 0.016 ± 0.015 & 0.017 ± 0.019 & 0.008 ± 0.015 & +0.001 [-0.006, +0.007] & 1.000 \\
+codebert & flatten & 0.015 ± 0.014 & 0.004 ± 0.004 & 0.005 ± 0.011 & -0.011 [-0.016, -0.005] & 1.000 \\
+unixcoder & rename & 0.058 ± 0.016 & 0.053 ± 0.028 & 0.049 ± 0.019 & -0.005 [-0.014, +0.004] & 1.000 \\
+unixcoder & strenc & 0.051 ± 0.016 & 0.043 ± 0.028 & 0.043 ± 0.024 & -0.008 [-0.017, +0.000] & 1.000 \\
+unixcoder & deadcode & 0.062 ± 0.017 & 0.046 ± 0.027 & 0.052 ± 0.013 & -0.016 [-0.025, -0.006] & 1.000 \\
+unixcoder & opaque & 0.057 ± 0.018 & 0.036 ± 0.023 & 0.051 ± 0.026 & -0.021 [-0.030, -0.012] & 1.000 \\
+unixcoder & flatten & 0.048 ± 0.010 & 0.043 ± 0.027 & 0.051 ± 0.017 & -0.006 [-0.014, +0.003] & 1.000 \\
+\hline
+\end{tabular}
+\end{table}

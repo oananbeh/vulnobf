@@ -1,0 +1,9 @@
+condition: codebert__Tho_opaque
+detector: encoder
+model_id: microsoft/codebert-base
+regime: Tho_opaque
+train_ops:
+- rename
+- strenc
+- deadcode
+- flatten

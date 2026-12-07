@@ -1,0 +1,9 @@
+condition: flawfinder__static
+detector: static
+regime: static
+train_ops: []
+seeds:
+- 0
+static:
+  minlevel: 1
+  tool: flawfinder

@@ -1,0 +1,16 @@
+condition: unixcoder__Tho_rename__v2
+detector: encoder
+model_id: microsoft/unixcoder-base
+regime: Tho_rename
+train_ops:
+- strenc
+- deadcode
+- opaque
+- flatten
+encoder:
+  input_mode: head
+  max_chunks: 4
+  lr: 2.0e-05
+  epochs: 10
+  grad_accum: 1
+  eval_each_epoch: true

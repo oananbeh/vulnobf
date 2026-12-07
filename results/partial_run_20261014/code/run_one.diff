@@ -1,0 +1,11 @@
+--- vulnobf/scripts/run_one.py	2026-10-14 14:58:13.000000000 +0000
++++ vulnobf_release/scripts/run_one.py	2026-11-29 19:14:20.006880880 +0000
+@@ -50,7 +50,7 @@
+         except ImportError:
+             device = "cpu"
+         pdir = os.path.join(ROOT, cfg["data"]["processed_dir"] + ("_smoke" if a.smoke else ""))
+-        train, valid, test = (read_jsonl(os.path.join(pdir, f"{s}.jsonl")) for s in ("train", "valid", cfg["data"].get("test_split", "test")))
++        train, valid, test = (read_jsonl(os.path.join(pdir, f"{s}.jsonl")) for s in ("train", "valid", "test"))
+         test_texts = {c: [r["text"][c] for r in test] for c in ALL_EVAL_CONDS}
+         revs = revisions()
+         det = cfg["detector"]

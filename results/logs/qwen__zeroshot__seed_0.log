@@ -1,0 +1,44 @@
+[23:06:44] qwen__zeroshot seed=0: FAILED
+Traceback (most recent call last):
+  File "/path/to/vulnobf/scripts/run_one.py", line 74, in main
+    preds, trunc = score_texts(cfg, test_texts, device, mid, model_rev, log)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/path/to/vulnobf/scripts/../src/models/llm.py", line 51, in score_texts
+    logits = model(**enc, use_cache=False).logits[:, -1, :].float()
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/path/to/vulnobf/.venv/lib64/python3.11/site-packages/torch/nn/modules/module.py", line 1553, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/path/to/vulnobf/.venv/lib64/python3.11/site-packages/torch/nn/modules/module.py", line 1562, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/path/to/vulnobf/.venv/lib64/python3.11/site-packages/accelerate/hooks.py", line 170, in new_forward
+    output = module._old_forward(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/path/to/vulnobf/.venv/lib64/python3.11/site-packages/transformers/models/qwen2/modeling_qwen2.py", line 1119, in forward
+    logits = logits.float()
+             ^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 3.23 GiB. GPU 0 has a total capacity of 15.77 GiB of which 3.21 GiB is free. Including non-PyTorch memory, this process has 12.55 GiB memory in use. Of the allocated memory 9.63 GiB is allocated by PyTorch, and 2.55 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+
+[23:12:01] qwen__zeroshot seed=0: scored clean: 870 functions, flagged 0.075
+[23:16:18] qwen__zeroshot seed=0: scored rename: 870 functions, flagged 0.075
+[23:20:29] qwen__zeroshot seed=0: scored strenc: 870 functions, flagged 0.123
+[23:24:09] qwen__zeroshot seed=0: scored deadcode: 870 functions, flagged 0.139
+[23:27:54] qwen__zeroshot seed=0: scored opaque: 870 functions, flagged 0.082
+[23:31:34] qwen__zeroshot seed=0: scored flatten: 870 functions, flagged 0.047
+[23:36:34] qwen__zeroshot seed=0: scored allops: 870 functions, flagged 0.137
+[23:39:46] qwen__zeroshot seed=0: scored norm1:clean: 870 functions, flagged 0.144
+[23:42:59] qwen__zeroshot seed=0: scored norm1:rename: 870 functions, flagged 0.145
+[23:46:13] qwen__zeroshot seed=0: scored norm1:strenc: 870 functions, flagged 0.145
+[23:49:25] qwen__zeroshot seed=0: scored norm1:deadcode: 870 functions, flagged 0.140
+[23:52:39] qwen__zeroshot seed=0: scored norm1:opaque: 870 functions, flagged 0.154
+[23:56:00] qwen__zeroshot seed=0: scored norm1:flatten: 870 functions, flagged 0.132
+[23:59:22] qwen__zeroshot seed=0: scored norm1:allops: 870 functions, flagged 0.156
+[00:02:35] qwen__zeroshot seed=0: scored norm2:clean: 870 functions, flagged 0.144
+[00:05:48] qwen__zeroshot seed=0: scored norm2:rename: 870 functions, flagged 0.145
+[00:09:01] qwen__zeroshot seed=0: scored norm2:strenc: 870 functions, flagged 0.145
+[00:12:14] qwen__zeroshot seed=0: scored norm2:deadcode: 870 functions, flagged 0.140
+[00:15:28] qwen__zeroshot seed=0: scored norm2:opaque: 870 functions, flagged 0.154
+[00:18:40] qwen__zeroshot seed=0: scored norm2:flatten: 870 functions, flagged 0.144
+[00:21:54] qwen__zeroshot seed=0: scored norm2:allops: 870 functions, flagged 0.152
+[00:21:57] qwen__zeroshot seed=0: done in 4413s; clean F1=0.140 pair_correct=0.030

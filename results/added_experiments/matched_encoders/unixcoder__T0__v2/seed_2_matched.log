@@ -1,0 +1,13 @@
+[03:08:25] unixcoder__T0__v2 seed=2: mode=head max_chunks=1 lr=2e-05 epochs=10 batch=16 accum=1 train_n=7568; tokenizing training variants: ['clean']
+[03:10:28] unixcoder__T0__v2 seed=2: epoch 1/10 mean loss 0.7087 valid_auc=0.525 valid_rank_share=0.649 valid_accuracy=0.511
+[03:12:04] unixcoder__T0__v2 seed=2: epoch 2/10 mean loss 0.7006 valid_auc=0.545 valid_rank_share=0.669 valid_accuracy=0.506
+[03:13:40] unixcoder__T0__v2 seed=2: epoch 3/10 mean loss 0.6968 valid_auc=0.550 valid_rank_share=0.652 valid_accuracy=0.517
+[03:15:16] unixcoder__T0__v2 seed=2: epoch 4/10 mean loss 0.6971 valid_auc=0.555 valid_rank_share=0.652 valid_accuracy=0.508
+[03:16:52] unixcoder__T0__v2 seed=2: epoch 5/10 mean loss 0.6956 valid_auc=0.557 valid_rank_share=0.618 valid_accuracy=0.522
+[03:18:28] unixcoder__T0__v2 seed=2: epoch 6/10 mean loss 0.6945 valid_auc=0.555 valid_rank_share=0.626 valid_accuracy=0.521
+[03:20:04] unixcoder__T0__v2 seed=2: epoch 7/10 mean loss 0.6897 valid_auc=0.560 valid_rank_share=0.628 valid_accuracy=0.534
+[03:21:41] unixcoder__T0__v2 seed=2: epoch 8/10 mean loss 0.6839 valid_auc=0.564 valid_rank_share=0.609 valid_accuracy=0.534
+[03:23:17] unixcoder__T0__v2 seed=2: epoch 9/10 mean loss 0.6740 valid_auc=0.562 valid_rank_share=0.588 valid_accuracy=0.534
+[03:24:53] unixcoder__T0__v2 seed=2: epoch 10/10 mean loss 0.6612 valid_auc=0.566 valid_rank_share=0.597 valid_accuracy=0.543
+[03:26:17] unixcoder__T0__v2 seed=2: checkpoints written to matched_edit_encoders/ckpt/unixcoder__T0__v2/seed_2: best-validation epoch 10 (AUC 0.5659809027777778), auc calls consistent=True
+[03:26:17] unixcoder__T0__v2 seed=2: done

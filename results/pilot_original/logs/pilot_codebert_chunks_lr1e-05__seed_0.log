@@ -1,0 +1,12 @@
+[13:01:08] pilot_codebert_chunks_lr1e-05 seed=0: mode=chunks max_chunks=4 lr=1e-05 epochs=10 batch=16 accum=4 train_n=7568; tokenizing training variants: ['clean']
+[13:05:43] pilot_codebert_chunks_lr1e-05 seed=0: epoch 1/10 mean loss 0.6979 valid_auc=0.508 valid_rank_share=0.574 valid_accuracy=0.503
+[13:09:50] pilot_codebert_chunks_lr1e-05 seed=0: epoch 2/10 mean loss 0.6964 valid_auc=0.518 valid_rank_share=0.627 valid_accuracy=0.500
+[13:13:57] pilot_codebert_chunks_lr1e-05 seed=0: epoch 3/10 mean loss 0.6958 valid_auc=0.524 valid_rank_share=0.595 valid_accuracy=0.522
+[13:18:04] pilot_codebert_chunks_lr1e-05 seed=0: epoch 4/10 mean loss 0.6950 valid_auc=0.522 valid_rank_share=0.598 valid_accuracy=0.508
+[13:22:11] pilot_codebert_chunks_lr1e-05 seed=0: epoch 5/10 mean loss 0.6942 valid_auc=0.527 valid_rank_share=0.601 valid_accuracy=0.507
+[13:26:18] pilot_codebert_chunks_lr1e-05 seed=0: epoch 6/10 mean loss 0.6935 valid_auc=0.524 valid_rank_share=0.584 valid_accuracy=0.510
+[13:30:25] pilot_codebert_chunks_lr1e-05 seed=0: epoch 7/10 mean loss 0.6918 valid_auc=0.528 valid_rank_share=0.601 valid_accuracy=0.514
+[13:34:32] pilot_codebert_chunks_lr1e-05 seed=0: epoch 8/10 mean loss 0.6913 valid_auc=0.531 valid_rank_share=0.615 valid_accuracy=0.522
+[13:38:39] pilot_codebert_chunks_lr1e-05 seed=0: epoch 9/10 mean loss 0.6896 valid_auc=0.528 valid_rank_share=0.592 valid_accuracy=0.511
+[13:42:46] pilot_codebert_chunks_lr1e-05 seed=0: epoch 10/10 mean loss 0.6884 valid_auc=0.527 valid_rank_share=0.588 valid_accuracy=0.521
+[13:42:57] pilot_codebert_chunks_lr1e-05 seed=0: pilot done: valid AUC=0.527 pair_correct=0.085

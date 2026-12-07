@@ -1,0 +1,11 @@
+condition: unixcoder__Tho_flatten__rnd
+detector: encoder
+model_id: microsoft/unixcoder-base
+regime: Tho_flatten
+train_ops:
+- rename
+- strenc
+- deadcode
+- opaque
+data:
+  processed_dir: data/processed_random

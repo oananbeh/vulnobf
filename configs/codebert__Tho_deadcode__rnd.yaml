@@ -1,0 +1,11 @@
+condition: codebert__Tho_deadcode__rnd
+detector: encoder
+model_id: microsoft/codebert-base
+regime: Tho_deadcode
+train_ops:
+- rename
+- strenc
+- opaque
+- flatten
+data:
+  processed_dir: data/processed_random

@@ -1,0 +1,38 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# Data: downloaded by scripts/prepare_data.sh, not stored here
+/data/
+
+# Unpacked raw results (the packed copy, results/raw.tar.gz, is tracked)
+/results/raw/
+/results_smoke/
+
+# Outputs of new runs of the follow-up experiments
+matched_edit_encoders/out/
+matched_edit_encoders/out_smoke/
+matched_edit_encoders/ckpt/
+matched_edit_encoders/preflight_report_*.json
+matched_edit_encoders/*.log
+encoder_training_pilot/out/
+encoder_training_pilot/out_smoke/
+encoder_training_pilot/ckpt_pilot/
+
+# Model weights and Slurm output
+*.pt
+*.bin
+*.safetensors
+*.ckpt
+slurm-*.out
+lscpu_*.txt

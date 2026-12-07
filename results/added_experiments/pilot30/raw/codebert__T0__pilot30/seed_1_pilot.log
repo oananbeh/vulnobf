@@ -1,0 +1,32 @@
+[03:26:32] codebert__T0__pilot30 seed=1: mode=head max_chunks=1 lr=2e-05 epochs=30 batch=16 accum=1 train_n=7568; tokenizing training variants: ['clean']
+[03:28:36] codebert__T0__pilot30 seed=1: epoch 1/30 mean loss 0.6990 valid_auc=0.522 valid_rank_share=0.592 valid_accuracy=0.502
+[03:30:12] codebert__T0__pilot30 seed=1: epoch 2/30 mean loss 0.6973 valid_auc=0.502 valid_rank_share=0.486 valid_accuracy=0.500
+[03:31:48] codebert__T0__pilot30 seed=1: epoch 3/30 mean loss 0.6955 valid_auc=0.512 valid_rank_share=0.514 valid_accuracy=0.500
+[03:33:25] codebert__T0__pilot30 seed=1: epoch 4/30 mean loss 0.6957 valid_auc=0.503 valid_rank_share=0.515 valid_accuracy=0.500
+[03:35:01] codebert__T0__pilot30 seed=1: epoch 5/30 mean loss 0.6960 valid_auc=0.516 valid_rank_share=0.515 valid_accuracy=0.500
+[03:36:37] codebert__T0__pilot30 seed=1: epoch 6/30 mean loss 0.6951 valid_auc=0.505 valid_rank_share=0.530 valid_accuracy=0.500
+[03:38:13] codebert__T0__pilot30 seed=1: epoch 7/30 mean loss 0.6953 valid_auc=0.519 valid_rank_share=0.529 valid_accuracy=0.500
+[03:39:49] codebert__T0__pilot30 seed=1: epoch 8/30 mean loss 0.6953 valid_auc=0.519 valid_rank_share=0.527 valid_accuracy=0.500
+[03:41:25] codebert__T0__pilot30 seed=1: epoch 9/30 mean loss 0.6956 valid_auc=0.501 valid_rank_share=0.499 valid_accuracy=0.500
+[03:43:02] codebert__T0__pilot30 seed=1: epoch 10/30 mean loss 0.6955 valid_auc=0.498 valid_rank_share=0.491 valid_accuracy=0.500
+[03:44:38] codebert__T0__pilot30 seed=1: epoch 11/30 mean loss 0.6956 valid_auc=0.519 valid_rank_share=0.530 valid_accuracy=0.500
+[03:46:14] codebert__T0__pilot30 seed=1: epoch 12/30 mean loss 0.6958 valid_auc=0.474 valid_rank_share=0.477 valid_accuracy=0.500
+[03:47:50] codebert__T0__pilot30 seed=1: epoch 13/30 mean loss 0.6950 valid_auc=0.520 valid_rank_share=0.511 valid_accuracy=0.500
+[03:49:26] codebert__T0__pilot30 seed=1: epoch 14/30 mean loss 0.6933 valid_auc=0.486 valid_rank_share=0.483 valid_accuracy=0.500
+[03:51:02] codebert__T0__pilot30 seed=1: epoch 15/30 mean loss 0.6953 valid_auc=0.501 valid_rank_share=0.506 valid_accuracy=0.500
+[03:52:39] codebert__T0__pilot30 seed=1: epoch 16/30 mean loss 0.6950 valid_auc=0.499 valid_rank_share=0.509 valid_accuracy=0.500
+[03:54:15] codebert__T0__pilot30 seed=1: epoch 17/30 mean loss 0.6950 valid_auc=0.518 valid_rank_share=0.511 valid_accuracy=0.500
+[03:55:51] codebert__T0__pilot30 seed=1: epoch 18/30 mean loss 0.6949 valid_auc=0.503 valid_rank_share=0.515 valid_accuracy=0.500
+[03:57:27] codebert__T0__pilot30 seed=1: epoch 19/30 mean loss 0.6943 valid_auc=0.497 valid_rank_share=0.489 valid_accuracy=0.500
+[03:59:04] codebert__T0__pilot30 seed=1: epoch 20/30 mean loss 0.6945 valid_auc=0.490 valid_rank_share=0.471 valid_accuracy=0.500
+[04:00:40] codebert__T0__pilot30 seed=1: epoch 21/30 mean loss 0.6938 valid_auc=0.495 valid_rank_share=0.478 valid_accuracy=0.500
+[04:02:16] codebert__T0__pilot30 seed=1: epoch 22/30 mean loss 0.6948 valid_auc=0.498 valid_rank_share=0.487 valid_accuracy=0.500
+[04:03:52] codebert__T0__pilot30 seed=1: epoch 23/30 mean loss 0.6938 valid_auc=0.507 valid_rank_share=0.506 valid_accuracy=0.500
+[04:05:29] codebert__T0__pilot30 seed=1: epoch 24/30 mean loss 0.6936 valid_auc=0.514 valid_rank_share=0.516 valid_accuracy=0.500
+[04:07:05] codebert__T0__pilot30 seed=1: epoch 25/30 mean loss 0.6938 valid_auc=0.480 valid_rank_share=0.489 valid_accuracy=0.500
+[04:08:41] codebert__T0__pilot30 seed=1: epoch 26/30 mean loss 0.6944 valid_auc=0.480 valid_rank_share=0.470 valid_accuracy=0.500
+[04:10:17] codebert__T0__pilot30 seed=1: epoch 27/30 mean loss 0.6939 valid_auc=0.463 valid_rank_share=0.465 valid_accuracy=0.500
+[04:11:54] codebert__T0__pilot30 seed=1: epoch 28/30 mean loss 0.6934 valid_auc=0.528 valid_rank_share=0.527 valid_accuracy=0.500
+[04:13:30] codebert__T0__pilot30 seed=1: epoch 29/30 mean loss 0.6935 valid_auc=0.506 valid_rank_share=0.498 valid_accuracy=0.500
+[04:15:07] codebert__T0__pilot30 seed=1: epoch 30/30 mean loss 0.6934 valid_auc=0.497 valid_rank_share=0.511 valid_accuracy=0.500
+[04:15:16] codebert__T0__pilot30 seed=1: pilot done: final valid AUC=0.497; best-validation epoch 28 (AUC 0.528049045138889)

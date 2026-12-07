@@ -1,0 +1,11 @@
+--- vulnobf/src/data/prepare.py	2026-10-14 14:58:13.000000000 +0000
++++ vulnobf_release/src/data/prepare.py	2026-11-29 19:14:20.009402174 +0000
+@@ -54,7 +54,7 @@
+ 
+ def build_row(args):
+     row, with_norm = args
+-    key = row.get("_key") or f"{row['pair_id']}|{row['role']}|{row['idx']}"
++    key = f"{row['pair_id']}|{row['role']}|{row['idx']}"
+     text = {"clean": row["func"]}
+     flags = {}
+     for c in OPS + ["allops"]:

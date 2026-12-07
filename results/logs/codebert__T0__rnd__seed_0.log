@@ -1,0 +1,5 @@
+[09:26:04] codebert__T0__rnd seed=0: tokenizing training variants: ['clean']
+[09:28:01] codebert__T0__rnd seed=0: epoch 1/3 mean loss 0.6984
+[09:29:31] codebert__T0__rnd seed=0: epoch 2/3 mean loss 0.6957
+[09:31:01] codebert__T0__rnd seed=0: epoch 3/3 mean loss 0.6934
+[09:33:17] codebert__T0__rnd seed=0: done in 434s; clean F1=0.491 pair_correct=0.062

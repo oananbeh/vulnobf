@@ -1,0 +1,32 @@
+[15:00:30] pilot_unixcoder_overfit seed=0: mode=head max_chunks=1 lr=5e-05 epochs=30 batch=16 accum=1 train_n=200; tokenizing training variants: ['clean']
+[15:00:39] pilot_unixcoder_overfit seed=0: epoch 1/30 mean loss 0.7194 valid_auc=0.500 valid_rank_share=0.499 valid_accuracy=0.501
+[15:00:46] pilot_unixcoder_overfit seed=0: epoch 2/30 mean loss 0.7242 valid_auc=0.509 valid_rank_share=0.539 valid_accuracy=0.508
+[15:00:54] pilot_unixcoder_overfit seed=0: epoch 3/30 mean loss 0.7157 valid_auc=0.509 valid_rank_share=0.572 valid_accuracy=0.500
+[15:01:01] pilot_unixcoder_overfit seed=0: epoch 4/30 mean loss 0.7399 valid_auc=0.515 valid_rank_share=0.571 valid_accuracy=0.506
+[15:01:09] pilot_unixcoder_overfit seed=0: epoch 5/30 mean loss 0.7037 valid_auc=0.521 valid_rank_share=0.597 valid_accuracy=0.500
+[15:01:16] pilot_unixcoder_overfit seed=0: epoch 6/30 mean loss 0.7093 valid_auc=0.522 valid_rank_share=0.610 valid_accuracy=0.500
+[15:01:23] pilot_unixcoder_overfit seed=0: epoch 7/30 mean loss 0.6924 valid_auc=0.524 valid_rank_share=0.598 valid_accuracy=0.508
+[15:01:31] pilot_unixcoder_overfit seed=0: epoch 8/30 mean loss 0.7009 valid_auc=0.524 valid_rank_share=0.617 valid_accuracy=0.508
+[15:01:38] pilot_unixcoder_overfit seed=0: epoch 9/30 mean loss 0.6991 valid_auc=0.525 valid_rank_share=0.596 valid_accuracy=0.501
+[15:01:46] pilot_unixcoder_overfit seed=0: epoch 10/30 mean loss 0.6945 valid_auc=0.527 valid_rank_share=0.606 valid_accuracy=0.504
+[15:01:53] pilot_unixcoder_overfit seed=0: epoch 11/30 mean loss 0.6768 valid_auc=0.526 valid_rank_share=0.592 valid_accuracy=0.508
+[15:02:01] pilot_unixcoder_overfit seed=0: epoch 12/30 mean loss 0.6830 valid_auc=0.530 valid_rank_share=0.597 valid_accuracy=0.514
+[15:02:08] pilot_unixcoder_overfit seed=0: epoch 13/30 mean loss 0.6409 valid_auc=0.530 valid_rank_share=0.576 valid_accuracy=0.515
+[15:02:15] pilot_unixcoder_overfit seed=0: epoch 14/30 mean loss 0.6295 valid_auc=0.527 valid_rank_share=0.583 valid_accuracy=0.508
+[15:02:23] pilot_unixcoder_overfit seed=0: epoch 15/30 mean loss 0.5712 valid_auc=0.528 valid_rank_share=0.570 valid_accuracy=0.512
+[15:02:30] pilot_unixcoder_overfit seed=0: epoch 16/30 mean loss 0.4663 valid_auc=0.531 valid_rank_share=0.584 valid_accuracy=0.517
+[15:02:38] pilot_unixcoder_overfit seed=0: epoch 17/30 mean loss 0.4262 valid_auc=0.530 valid_rank_share=0.566 valid_accuracy=0.512
+[15:02:45] pilot_unixcoder_overfit seed=0: epoch 18/30 mean loss 0.4094 valid_auc=0.529 valid_rank_share=0.553 valid_accuracy=0.527
+[15:02:52] pilot_unixcoder_overfit seed=0: epoch 19/30 mean loss 0.3246 valid_auc=0.531 valid_rank_share=0.556 valid_accuracy=0.527
+[15:03:00] pilot_unixcoder_overfit seed=0: epoch 20/30 mean loss 0.2957 valid_auc=0.532 valid_rank_share=0.551 valid_accuracy=0.526
+[15:03:07] pilot_unixcoder_overfit seed=0: epoch 21/30 mean loss 0.3203 valid_auc=0.527 valid_rank_share=0.532 valid_accuracy=0.506
+[15:03:15] pilot_unixcoder_overfit seed=0: epoch 22/30 mean loss 0.3032 valid_auc=0.528 valid_rank_share=0.541 valid_accuracy=0.514
+[15:03:22] pilot_unixcoder_overfit seed=0: epoch 23/30 mean loss 0.2880 valid_auc=0.531 valid_rank_share=0.543 valid_accuracy=0.522
+[15:03:29] pilot_unixcoder_overfit seed=0: epoch 24/30 mean loss 0.2581 valid_auc=0.529 valid_rank_share=0.543 valid_accuracy=0.527
+[15:03:37] pilot_unixcoder_overfit seed=0: epoch 25/30 mean loss 0.2373 valid_auc=0.528 valid_rank_share=0.536 valid_accuracy=0.515
+[15:03:44] pilot_unixcoder_overfit seed=0: epoch 26/30 mean loss 0.2385 valid_auc=0.529 valid_rank_share=0.539 valid_accuracy=0.521
+[15:03:52] pilot_unixcoder_overfit seed=0: epoch 27/30 mean loss 0.2250 valid_auc=0.527 valid_rank_share=0.549 valid_accuracy=0.523
+[15:03:59] pilot_unixcoder_overfit seed=0: epoch 28/30 mean loss 0.2368 valid_auc=0.527 valid_rank_share=0.549 valid_accuracy=0.514
+[15:04:06] pilot_unixcoder_overfit seed=0: epoch 29/30 mean loss 0.2201 valid_auc=0.527 valid_rank_share=0.536 valid_accuracy=0.526
+[15:04:14] pilot_unixcoder_overfit seed=0: epoch 30/30 mean loss 0.2081 valid_auc=0.527 valid_rank_share=0.534 valid_accuracy=0.529
+[15:04:19] pilot_unixcoder_overfit seed=0: pilot done: valid AUC=0.527 pair_correct=0.117

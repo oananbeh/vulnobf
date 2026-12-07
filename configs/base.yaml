@@ -1,0 +1,30 @@
+# Shared settings. Condition files in this folder overlay these values.
+data:
+  repo: colin/PrimeVul
+  processed_dir: data/processed
+obfuscation:
+  seed: 0                    # operator randomness is derived from (seed, operator, sample key)
+seeds: [0, 1, 2, 3, 4]       # overridden by deterministic detectors
+encoder:
+  max_len: 512
+  batch_size: 16
+  eval_batch_size: 64
+  lr: 2.0e-5
+  weight_decay: 0.01
+  epochs: 3
+  warmup_ratio: 0.06
+  grad_clip: 1.0
+  fp16: true                 # V100 has no bfloat16
+bow:
+  min_df: 2
+  max_features: 50000
+  C: 1.0
+  max_iter: 2000
+llm:
+  model_id: Qwen/Qwen2.5-Coder-7B-Instruct
+  quantize: 4bit             # 7.6B parameters do not fit a 16 GiB V100 in fp16 with activations
+  max_code_tokens: 2048
+  batch_size: 4
+smoke_overrides:
+  encoder: {epochs: 1, batch_size: 4, eval_batch_size: 8, max_len: 128}
+  llm: {model_id: Qwen/Qwen2.5-Coder-0.5B-Instruct, quantize: none, batch_size: 2, max_code_tokens: 384}

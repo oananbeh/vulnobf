@@ -1,0 +1,114 @@
+{
+ "raw_snapshot": "data/raw/datasets--colin--PrimeVul/snapshots/4fd7158322872d711e90f091dbd8673ef32cb1be",
+ "duplicate_idx_in_raw": 7,
+ "chrono": {
+  "n_pairs": 435,
+  "raw_text_differs_from_processed_clean": 0,
+  "raw_label_differs": 0,
+  "measures": {
+   "lexer_tokens": {
+    "pair_correct": 0.8022988505747126,
+    "reverse": 0.10574712643678161,
+    "ties": 0.09195402298850575,
+    "ranking_share": 0.8482758620689655,
+    "binomial_p": 9.411769146655956e-59,
+    "counts": {
+     "correct": 349,
+     "reverse": 46,
+     "ties": 40
+    }
+   },
+   "characters": {
+    "pair_correct": 0.8597701149425288,
+    "reverse": 0.10804597701149425,
+    "ties": 0.03218390804597701,
+    "ranking_share": 0.8758620689655172,
+    "binomial_p": 2.484949233874156e-64,
+    "counts": {
+     "correct": 374,
+     "reverse": 47,
+     "ties": 14
+    }
+   },
+   "lines": {
+    "pair_correct": 0.6942528735632184,
+    "reverse": 0.08505747126436781,
+    "ties": 0.2206896551724138,
+    "ranking_share": 0.8045977011494253,
+    "binomial_p": 7.965676350034297e-53,
+    "counts": {
+     "correct": 302,
+     "reverse": 37,
+     "ties": 96
+    }
+   },
+   "whitespace_words": {
+    "pair_correct": 0.7655172413793103,
+    "reverse": 0.10574712643678161,
+    "ties": 0.12873563218390804,
+    "ranking_share": 0.8298850574712644,
+    "binomial_p": 8.223268151716054e-55,
+    "counts": {
+     "correct": 333,
+     "reverse": 46,
+     "ties": 56
+    }
+   }
+  }
+ },
+ "random": {
+  "n_pairs": 470,
+  "raw_text_differs_from_processed_clean": 0,
+  "raw_label_differs": 0,
+  "measures": {
+   "lexer_tokens": {
+    "pair_correct": 0.823404255319149,
+    "reverse": 0.1,
+    "ties": 0.07659574468085106,
+    "ranking_share": 0.8617021276595744,
+    "binomial_p": 1.3698239342983934e-67,
+    "counts": {
+     "correct": 387,
+     "reverse": 47,
+     "ties": 36
+    }
+   },
+   "characters": {
+    "pair_correct": 0.8595744680851064,
+    "reverse": 0.11702127659574468,
+    "ties": 0.023404255319148935,
+    "ranking_share": 0.8712765957446809,
+    "binomial_p": 1.054893848750477e-66,
+    "counts": {
+     "correct": 404,
+     "reverse": 55,
+     "ties": 11
+    }
+   },
+   "lines": {
+    "pair_correct": 0.7021276595744681,
+    "reverse": 0.07659574468085106,
+    "ties": 0.22127659574468084,
+    "ranking_share": 0.8127659574468085,
+    "binomial_p": 1.3051913146242612e-60,
+    "counts": {
+     "correct": 330,
+     "reverse": 36,
+     "ties": 104
+    }
+   },
+   "whitespace_words": {
+    "pair_correct": 0.7914893617021277,
+    "reverse": 0.09148936170212765,
+    "ties": 0.11702127659574468,
+    "ranking_share": 0.85,
+    "binomial_p": 1.7478620437094712e-66,
+    "counts": {
+     "correct": 372,
+     "reverse": 43,
+     "ties": 55
+    }
+   }
+  }
+ }
+}

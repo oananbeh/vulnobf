@@ -1,0 +1,9 @@
+condition: unixcoder__Tho_strenc
+detector: encoder
+model_id: microsoft/unixcoder-base
+regime: Tho_strenc
+train_ops:
+- rename
+- deadcode
+- opaque
+- flatten

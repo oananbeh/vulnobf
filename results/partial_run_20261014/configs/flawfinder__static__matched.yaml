@@ -1,0 +1,12 @@
+detector: static
+regime: static
+train_ops: []
+seeds:
+- 0
+static:
+  minlevel: 1
+  tool: flawfinder
+condition: flawfinder__static__matched
+data:
+  processed_dir: data/processed
+  test_split: test_matched

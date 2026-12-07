@@ -1,0 +1,12 @@
+condition: unixcoder__T0__v2
+detector: encoder
+model_id: microsoft/unixcoder-base
+regime: T0
+train_ops: []
+encoder:
+  input_mode: head
+  max_chunks: 4
+  lr: 2.0e-05
+  epochs: 10
+  grad_accum: 1
+  eval_each_epoch: true

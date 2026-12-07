@@ -1,0 +1,353 @@
+{
+ "condition": "codebert__T0__pilot30",
+ "seed": 0,
+ "config": {
+  "data": {
+   "repo": "colin/PrimeVul",
+   "processed_dir": "data/processed"
+  },
+  "obfuscation": {
+   "seed": 0
+  },
+  "seeds": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "encoder": {
+   "max_len": 512,
+   "batch_size": 16,
+   "eval_batch_size": 64,
+   "lr": 2e-05,
+   "weight_decay": 0.01,
+   "epochs": 30,
+   "warmup_ratio": 0.06,
+   "grad_clip": 1.0,
+   "fp16": true,
+   "input_mode": "head",
+   "max_chunks": 4,
+   "grad_accum": 1,
+   "eval_each_epoch": true
+  },
+  "bow": {
+   "min_df": 2,
+   "max_features": 50000,
+   "C": 1.0,
+   "max_iter": 2000
+  },
+  "llm": {
+   "model_id": "Qwen/Qwen2.5-Coder-7B-Instruct",
+   "quantize": "4bit",
+   "max_code_tokens": 2048,
+   "batch_size": 4
+  },
+  "smoke_overrides": {
+   "encoder": {
+    "epochs": 1,
+    "batch_size": 4,
+    "eval_batch_size": 8,
+    "max_len": 128
+   },
+   "llm": {
+    "model_id": "Qwen/Qwen2.5-Coder-0.5B-Instruct",
+    "quantize": "none",
+    "batch_size": 2,
+    "max_code_tokens": 384
+   }
+  },
+  "condition": "codebert__T0__pilot30",
+  "detector": "encoder",
+  "model_id": "microsoft/codebert-base",
+  "regime": "T0",
+  "train_ops": []
+ },
+ "config_hash": "94b72563aaf47946",
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss": 0.6981833030255098,
+   "valid_auc": 0.5215624999999999,
+   "valid_rank_share": 0.6145833333333334,
+   "valid_accuracy": 0.5
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.6961777784859655,
+   "valid_auc": 0.5109071180555556,
+   "valid_rank_share": 0.5916666666666667,
+   "valid_accuracy": 0.5
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.696402271630648,
+   "valid_auc": 0.5211653645833334,
+   "valid_rank_share": 0.596875,
+   "valid_accuracy": 0.5
+  },
+  {
+   "epoch": 4,
+   "train_loss": 0.6950890190001522,
+   "valid_auc": 0.5208962673611112,
+   "valid_rank_share": 0.5927083333333333,
+   "valid_accuracy": 0.5
+  },
+  {
+   "epoch": 5,
+   "train_loss": 0.6963546393285595,
+   "valid_auc": 0.5000455729166666,
+   "valid_rank_share": 0.4864583333333333,
+   "valid_accuracy": 0.5
+  },
+  {
+   "epoch": 6,
+   "train_loss": 0.696682333946228,
+   "valid_auc": 0.5111067708333333,
+   "valid_rank_share": 0.5604166666666667,
+   "valid_accuracy": 0.5
+  },
+  {
+   "epoch": 7,
+   "train_loss": 0.6946684279603131,
+   "valid_auc": 0.5197916666666667,
+   "valid_rank_share": 0.5708333333333333,
+   "valid_accuracy": 0.5
+  },
+  {
+   "epoch": 8,
+   "train_loss": 0.695579490248295,
+   "valid_auc": 0.5227994791666667,
+   "valid_rank_share": 0.596875,
+   "valid_accuracy": 0.5
+  },
+  {
+   "epoch": 9,
+   "train_loss": 0.6946447663024918,
+   "valid_auc": 0.49684244791666676,
+   "valid_rank_share": 0.5125,
+   "valid_accuracy": 0.5
+  },
+  {
+   "epoch": 10,
+   "train_loss": 0.6951205764462025,
+   "valid_auc": 0.5205946180555556,
+   "valid_rank_share": 0.5572916666666666,
+   "valid_accuracy": 0.5
+  },
+  {
+   "epoch": 11,
+   "train_loss": 0.6951217787462359,
+   "valid_auc": 0.5220464409722223,
+   "valid_rank_share": 0.609375,
+   "valid_accuracy": 0.5
+  },
+  {
+   "epoch": 12,
+   "train_loss": 0.6953547230230578,
+   "valid_auc": 0.5265776909722222,
+   "valid_rank_share": 0.5927083333333333,
+   "valid_accuracy": 0.5
+  },
+  {
+   "epoch": 13,
+   "train_loss": 0.6949236813861774,
+   "valid_auc": 0.5344986979166667,
+   "valid_rank_share": 0.646875,
+   "valid_accuracy": 0.5
+  },
+  {
+   "epoch": 14,
+   "train_loss": 0.6938648462043504,
+   "valid_auc": 0.5340299479166666,
+   "valid_rank_share": 0.56875,
+   "valid_accuracy": 0.5
+  },
+  {
+   "epoch": 15,
+   "train_loss": 0.6949691719535037,
+   "valid_auc": 0.5335590277777778,
+   "valid_rank_share": 0.5635416666666667,
+   "valid_accuracy": 0.5
+  },
+  {
+   "epoch": 16,
+   "train_loss": 0.6938222868497982,
+   "valid_auc": 0.5233116319444444,
+   "valid_rank_share": 0.5979166666666667,
+   "valid_accuracy": 0.5145833333333333
+  },
+  {
+   "epoch": 17,
+   "train_loss": 0.69409888894563,
+   "valid_auc": 0.522361111111111,
+   "valid_rank_share": 0.5822916666666667,
+   "valid_accuracy": 0.5
+  },
+  {
+   "epoch": 18,
+   "train_loss": 0.6950255931053807,
+   "valid_auc": 0.5139366319444444,
+   "valid_rank_share": 0.5354166666666667,
+   "valid_accuracy": 0.5
+  },
+  {
+   "epoch": 19,
+   "train_loss": 0.6944730353657842,
+   "valid_auc": 0.5186979166666668,
+   "valid_rank_share": 0.5510416666666667,
+   "valid_accuracy": 0.5
+  },
+  {
+   "epoch": 20,
+   "train_loss": 0.694260233678475,
+   "valid_auc": 0.5199674479166667,
+   "valid_rank_share": 0.55625,
+   "valid_accuracy": 0.5
+  },
+  {
+   "epoch": 21,
+   "train_loss": 0.6941725741481176,
+   "valid_auc": 0.5153450520833333,
+   "valid_rank_share": 0.5510416666666667,
+   "valid_accuracy": 0.5
+  },
+  {
+   "epoch": 22,
+   "train_loss": 0.6945005153752785,
+   "valid_auc": 0.5184939236111111,
+   "valid_rank_share": 0.5395833333333333,
+   "valid_accuracy": 0.5
+  },
+  {
+   "epoch": 23,
+   "train_loss": 0.6938622067140978,
+   "valid_auc": 0.5231814236111111,
+   "valid_rank_share": 0.5458333333333333,
+   "valid_accuracy": 0.5
+  },
+  {
+   "epoch": 24,
+   "train_loss": 0.6940957359481311,
+   "valid_auc": 0.5116493055555555,
+   "valid_rank_share": 0.515625,
+   "valid_accuracy": 0.5
+  },
+  {
+   "epoch": 25,
+   "train_loss": 0.6937408585881077,
+   "valid_auc": 0.5186762152777777,
+   "valid_rank_share": 0.5427083333333333,
+   "valid_accuracy": 0.5
+  },
+  {
+   "epoch": 26,
+   "train_loss": 0.6943124565463238,
+   "valid_auc": 0.5220334201388889,
+   "valid_rank_share": 0.55,
+   "valid_accuracy": 0.5208333333333334
+  },
+  {
+   "epoch": 27,
+   "train_loss": 0.6939093329437691,
+   "valid_auc": 0.5073654513888889,
+   "valid_rank_share": 0.49583333333333335,
+   "valid_accuracy": 0.5
+  },
+  {
+   "epoch": 28,
+   "train_loss": 0.693004388889853,
+   "valid_auc": 0.4961263020833333,
+   "valid_rank_share": 0.48333333333333334,
+   "valid_accuracy": 0.5
+  },
+  {
+   "epoch": 29,
+   "train_loss": 0.6937952672956358,
+   "valid_auc": 0.4928428819444444,
+   "valid_rank_share": 0.47604166666666664,
+   "valid_accuracy": 0.5
+  },
+  {
+   "epoch": 30,
+   "train_loss": 0.6932099194405699,
+   "valid_auc": 0.49961805555555555,
+   "valid_rank_share": 0.48020833333333335,
+   "valid_accuracy": 0.5
+  }
+ ],
+ "valid_clean": {
+  "n": 960,
+  "n_pairs": 480,
+  "tp": 0,
+  "fp": 0,
+  "fn": 480,
+  "tn": 480,
+  "accuracy": 0.5,
+  "precision": 0.0,
+  "recall": 0.0,
+  "f1": 0.0,
+  "auc": 0.49961805555555555,
+  "pair_correct": 0.0,
+  "pair_both_vuln": 0.0,
+  "pair_both_benign": 1.0,
+  "pair_reverse": 0.0,
+  "pair_counts": {
+   "correct": 0,
+   "both_vuln": 0,
+   "both_benign": 480,
+   "reverse": 0,
+   "total": 480
+  }
+ },
+ "wall_time_sec": 2926.06,
+ "smoke": false,
+ "test_split_read": false,
+ "checkpoint": {
+  "dir": "encoder_training_pilot/ckpt_pilot/codebert__T0__pilot30/seed_0",
+  "epochs": 30,
+  "valid_auc_by_epoch": [
+   0.5215624999999999,
+   0.5109071180555556,
+   0.5211653645833334,
+   0.5208962673611112,
+   0.5000455729166666,
+   0.5111067708333333,
+   0.5197916666666667,
+   0.5227994791666667,
+   0.49684244791666676,
+   0.5205946180555556,
+   0.5220464409722223,
+   0.5265776909722222,
+   0.5344986979166667,
+   0.5340299479166666,
+   0.5335590277777778,
+   0.5233116319444444,
+   0.522361111111111,
+   0.5139366319444444,
+   0.5186979166666668,
+   0.5199674479166667,
+   0.5153450520833333,
+   0.5184939236111111,
+   0.5231814236111111,
+   0.5116493055555555,
+   0.5186762152777777,
+   0.5220334201388889,
+   0.5073654513888889,
+   0.4961263020833333,
+   0.4928428819444444,
+   0.49961805555555555
+  ],
+  "n_auc_calls": 31,
+  "auc_calls_consistent": true,
+  "final_epoch": 30,
+  "final_valid_auc": 0.49961805555555555,
+  "files": {
+   "final/config.json": "209c2e0a3f1495050f2febb626c03343b3ece281ccdaefc810c8439c674db7bb",
+   "final/model.safetensors": "6e29b47e5a369c96639ee4e5a947b282ddcbcb4916ec9148197115b1e51347f4",
+   "best_val/state_dict_epoch13.pt": "efd4a6084213d489c5a2c56186be49b4395fde2e2c276e6984cb0fdb1e83095e"
+  },
+  "best_valid_auc_epoch": 13,
+  "best_valid_auc": 0.5344986979166667
+ }
+}

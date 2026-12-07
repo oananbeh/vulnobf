@@ -1,0 +1,10 @@
+condition: codebert__Tall
+detector: encoder
+model_id: microsoft/codebert-base
+regime: Tall
+train_ops:
+- rename
+- strenc
+- deadcode
+- opaque
+- flatten

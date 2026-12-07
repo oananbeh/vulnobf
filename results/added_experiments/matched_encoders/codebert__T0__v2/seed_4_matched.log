@@ -1,0 +1,13 @@
+[01:38:48] codebert__T0__v2 seed=4: mode=head max_chunks=1 lr=2e-05 epochs=10 batch=16 accum=1 train_n=7568; tokenizing training variants: ['clean']
+[01:40:56] codebert__T0__v2 seed=4: epoch 1/10 mean loss 0.6990 valid_auc=0.524 valid_rank_share=0.608 valid_accuracy=0.500
+[01:42:32] codebert__T0__v2 seed=4: epoch 2/10 mean loss 0.6979 valid_auc=0.521 valid_rank_share=0.588 valid_accuracy=0.502
+[01:44:08] codebert__T0__v2 seed=4: epoch 3/10 mean loss 0.6964 valid_auc=0.539 valid_rank_share=0.631 valid_accuracy=0.500
+[01:45:44] codebert__T0__v2 seed=4: epoch 4/10 mean loss 0.6950 valid_auc=0.539 valid_rank_share=0.631 valid_accuracy=0.500
+[01:47:20] codebert__T0__v2 seed=4: epoch 5/10 mean loss 0.6941 valid_auc=0.545 valid_rank_share=0.650 valid_accuracy=0.509
+[01:48:57] codebert__T0__v2 seed=4: epoch 6/10 mean loss 0.6935 valid_auc=0.543 valid_rank_share=0.592 valid_accuracy=0.518
+[01:50:33] codebert__T0__v2 seed=4: epoch 7/10 mean loss 0.6931 valid_auc=0.546 valid_rank_share=0.596 valid_accuracy=0.532
+[01:52:09] codebert__T0__v2 seed=4: epoch 8/10 mean loss 0.6916 valid_auc=0.548 valid_rank_share=0.598 valid_accuracy=0.519
+[01:53:45] codebert__T0__v2 seed=4: epoch 9/10 mean loss 0.6886 valid_auc=0.548 valid_rank_share=0.591 valid_accuracy=0.537
+[01:55:22] codebert__T0__v2 seed=4: epoch 10/10 mean loss 0.6856 valid_auc=0.548 valid_rank_share=0.601 valid_accuracy=0.537
+[01:56:50] codebert__T0__v2 seed=4: checkpoints written to matched_edit_encoders/ckpt/codebert__T0__v2/seed_4: best-validation epoch 10 (AUC 0.5484006076388889), auc calls consistent=True
+[01:56:51] codebert__T0__v2 seed=4: done

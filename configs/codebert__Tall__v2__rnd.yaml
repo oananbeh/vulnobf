@@ -1,0 +1,19 @@
+condition: codebert__Tall__v2__rnd
+detector: encoder
+model_id: microsoft/codebert-base
+regime: Tall
+train_ops:
+- rename
+- strenc
+- deadcode
+- opaque
+- flatten
+encoder:
+  input_mode: head
+  max_chunks: 4
+  lr: 2.0e-05
+  epochs: 10
+  grad_accum: 1
+  eval_each_epoch: true
+data:
+  processed_dir: data/processed_random

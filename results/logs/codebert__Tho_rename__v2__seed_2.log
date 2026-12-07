@@ -1,0 +1,12 @@
+[17:56:00] codebert__Tho_rename__v2 seed=2: mode=head max_chunks=1 lr=2e-05 epochs=10 batch=16 accum=1 train_n=7568; tokenizing training variants: ['clean', 'strenc', 'deadcode', 'opaque', 'flatten']
+[18:00:04] codebert__Tho_rename__v2 seed=2: epoch 1/10 mean loss 0.6988 valid_auc=0.524 valid_rank_share=0.583 valid_accuracy=0.500
+[18:01:41] codebert__Tho_rename__v2 seed=2: epoch 2/10 mean loss 0.6975 valid_auc=0.520 valid_rank_share=0.586 valid_accuracy=0.505
+[18:03:17] codebert__Tho_rename__v2 seed=2: epoch 3/10 mean loss 0.6948 valid_auc=0.527 valid_rank_share=0.581 valid_accuracy=0.500
+[18:04:54] codebert__Tho_rename__v2 seed=2: epoch 4/10 mean loss 0.6959 valid_auc=0.524 valid_rank_share=0.615 valid_accuracy=0.500
+[18:06:31] codebert__Tho_rename__v2 seed=2: epoch 5/10 mean loss 0.6951 valid_auc=0.533 valid_rank_share=0.596 valid_accuracy=0.500
+[18:08:08] codebert__Tho_rename__v2 seed=2: epoch 6/10 mean loss 0.6943 valid_auc=0.541 valid_rank_share=0.613 valid_accuracy=0.501
+[18:09:45] codebert__Tho_rename__v2 seed=2: epoch 7/10 mean loss 0.6935 valid_auc=0.542 valid_rank_share=0.605 valid_accuracy=0.520
+[18:11:22] codebert__Tho_rename__v2 seed=2: epoch 8/10 mean loss 0.6934 valid_auc=0.536 valid_rank_share=0.602 valid_accuracy=0.528
+[18:12:59] codebert__Tho_rename__v2 seed=2: epoch 9/10 mean loss 0.6924 valid_auc=0.535 valid_rank_share=0.603 valid_accuracy=0.526
+[18:14:35] codebert__Tho_rename__v2 seed=2: epoch 10/10 mean loss 0.6899 valid_auc=0.539 valid_rank_share=0.606 valid_accuracy=0.533
+[18:16:31] codebert__Tho_rename__v2 seed=2: done in 1236s; clean F1=0.557 pair_correct=0.069

@@ -1,0 +1,12 @@
+detector: static
+regime: static
+train_ops: []
+seeds:
+- 0
+static:
+  enable: warning,portability
+  tool: cppcheck
+condition: cppcheck__static__matched__rnd
+data:
+  processed_dir: data/processed_random
+  test_split: test_matched

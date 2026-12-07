@@ -1,0 +1,82 @@
+{
+ "codebert": {
+  "seeds": [
+   0,
+   1
+  ],
+  "per_seed": [
+   {
+    "seed": 0,
+    "best_epoch": 13,
+    "best_auc": 0.5344986979166667,
+    "rank_at_best": 0.646875,
+    "final_auc": 0.49961805555555555,
+    "final_rank": 0.48020833333333335,
+    "final_loss": 0.6932099194405699,
+    "min_loss": 0.693004388889853
+   },
+   {
+    "seed": 1,
+    "best_epoch": 28,
+    "best_auc": 0.528049045138889,
+    "rank_at_best": 0.5270833333333333,
+    "final_auc": 0.49732638888888886,
+    "final_rank": 0.5114583333333333,
+    "final_loss": 0.6934373141847252,
+    "min_loss": 0.6932967758833984
+   }
+  ],
+  "mean_best_auc": 0.5312738715277778,
+  "gain_vs_10_epoch": -0.0015261284722222213,
+  "mean_rank_at_best": 0.5869791666666666,
+  "baseline": {
+   "auc": 0.5328,
+   "rank": 0.5777
+  },
+  "gain_ok": false,
+  "rank_ok": true,
+  "memorisation_flag": false,
+  "supplementary_mean_final_epoch_auc": 0.4984722222222222,
+  "full_test_run_warranted": false
+ },
+ "unixcoder": {
+  "seeds": [
+   0,
+   1
+  ],
+  "per_seed": [
+   {
+    "seed": 0,
+    "best_epoch": 11,
+    "best_auc": 0.5904578993055556,
+    "rank_at_best": 0.646875,
+    "final_auc": 0.5635915798611111,
+    "final_rank": 0.5760416666666667,
+    "final_loss": 0.3200870937732763,
+    "min_loss": 0.3200870937732763
+   },
+   {
+    "seed": 1,
+    "best_epoch": 30,
+    "best_auc": 0.5856054687500001,
+    "rank_at_best": 0.565625,
+    "final_auc": 0.5856054687500001,
+    "final_rank": 0.565625,
+    "final_loss": 0.3056568964985032,
+    "min_loss": 0.3050800876624992
+   }
+  ],
+  "mean_best_auc": 0.5880316840277778,
+  "gain_vs_10_epoch": 0.01503168402777788,
+  "mean_rank_at_best": 0.60625,
+  "baseline": {
+   "auc": 0.573,
+   "rank": 0.6127
+  },
+  "gain_ok": false,
+  "rank_ok": false,
+  "memorisation_flag": false,
+  "supplementary_mean_final_epoch_auc": 0.5745985243055556,
+  "full_test_run_warranted": false
+ }
+}

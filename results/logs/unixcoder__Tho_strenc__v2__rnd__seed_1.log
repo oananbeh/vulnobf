@@ -1,0 +1,12 @@
+[20:17:27] unixcoder__Tho_strenc__v2__rnd seed=1: mode=head max_chunks=1 lr=2e-05 epochs=10 batch=16 accum=1 train_n=7518; tokenizing training variants: ['clean', 'rename', 'deadcode', 'opaque', 'flatten']
+[20:21:05] unixcoder__Tho_strenc__v2__rnd seed=1: epoch 1/10 mean loss 0.7093 valid_auc=0.525 valid_rank_share=0.616 valid_accuracy=0.500
+[20:22:41] unixcoder__Tho_strenc__v2__rnd seed=1: epoch 2/10 mean loss 0.7010 valid_auc=0.537 valid_rank_share=0.604 valid_accuracy=0.499
+[20:24:16] unixcoder__Tho_strenc__v2__rnd seed=1: epoch 3/10 mean loss 0.6985 valid_auc=0.547 valid_rank_share=0.599 valid_accuracy=0.500
+[20:25:52] unixcoder__Tho_strenc__v2__rnd seed=1: epoch 4/10 mean loss 0.6954 valid_auc=0.552 valid_rank_share=0.623 valid_accuracy=0.522
+[20:27:28] unixcoder__Tho_strenc__v2__rnd seed=1: epoch 5/10 mean loss 0.6946 valid_auc=0.555 valid_rank_share=0.639 valid_accuracy=0.513
+[20:29:03] unixcoder__Tho_strenc__v2__rnd seed=1: epoch 6/10 mean loss 0.6928 valid_auc=0.559 valid_rank_share=0.650 valid_accuracy=0.544
+[20:30:39] unixcoder__Tho_strenc__v2__rnd seed=1: epoch 7/10 mean loss 0.6906 valid_auc=0.565 valid_rank_share=0.650 valid_accuracy=0.546
+[20:32:14] unixcoder__Tho_strenc__v2__rnd seed=1: epoch 8/10 mean loss 0.6871 valid_auc=0.570 valid_rank_share=0.653 valid_accuracy=0.546
+[20:33:50] unixcoder__Tho_strenc__v2__rnd seed=1: epoch 9/10 mean loss 0.6837 valid_auc=0.574 valid_rank_share=0.647 valid_accuracy=0.548
+[20:35:26] unixcoder__Tho_strenc__v2__rnd seed=1: epoch 10/10 mean loss 0.6803 valid_auc=0.576 valid_rank_share=0.645 valid_accuracy=0.552
+[20:37:37] unixcoder__Tho_strenc__v2__rnd seed=1: done in 1213s; clean F1=0.570 pair_correct=0.100

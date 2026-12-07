@@ -1,0 +1,11 @@
+condition: bow__Tall
+detector: bow
+regime: Tall
+train_ops:
+- rename
+- strenc
+- deadcode
+- opaque
+- flatten
+seeds:
+- 0

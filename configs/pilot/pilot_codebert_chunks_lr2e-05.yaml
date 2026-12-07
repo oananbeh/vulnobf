@@ -1,0 +1,13 @@
+condition: pilot_codebert_chunks_lr2e-05
+detector: encoder
+model_id: microsoft/codebert-base
+regime: T0
+train_ops: []
+encoder:
+  input_mode: chunks
+  max_chunks: 4
+  lr: 2.0e-05
+  epochs: 10
+  eval_each_epoch: true
+  batch_size: 16
+  grad_accum: 4

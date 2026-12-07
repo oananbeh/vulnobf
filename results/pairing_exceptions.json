@@ -1,0 +1,137 @@
+{
+ "train": {
+  "pairs_in_file": 3789,
+  "dropped_pair_positions": [
+   2333,
+   2527,
+   2530,
+   2604,
+   3604
+  ],
+  "commit_mismatch": [
+   {
+    "pair_position": 2117,
+    "idx_vuln": 195818,
+    "idx_patched": 60043,
+    "project": "ImageMagick",
+    "commit_id_vuln": "f0232a2a45dfd003c1faf6079497895df3ab0ee1",
+    "commit_id_patched": "8ca35831e91c3db8c6d281d09b605001003bec08"
+   },
+   {
+    "pair_position": 2361,
+    "idx_vuln": 199823,
+    "idx_patched": 77460,
+    "project": "w3m",
+    "commit_id_vuln": "a25fd09f74fb83499396935a96d63bb7cb8e2c58",
+    "commit_id_patched": "7fdc83b0364005a0b5ed869230dd81752ba022e8"
+   },
+   {
+    "pair_position": 2434,
+    "idx_vuln": 200657,
+    "idx_patched": 187226,
+    "project": "qemu",
+    "commit_id_vuln": "940973ae0b45c9b6817bab8e4cf4df99a9ef83d7",
+    "commit_id_patched": "3251bdcf1c67427d964517053c3d185b46e618e8"
+   },
+   {
+    "pair_position": 2630,
+    "idx_vuln": 204020,
+    "idx_patched": 174145,
+    "project": "w3m",
+    "commit_id_vuln": "a6257663824c63abb3c62c4dd62455fe6f63d958",
+    "commit_id_patched": "8354763b90490d4105695df52674d0fcef823e92"
+   },
+   {
+    "pair_position": 2648,
+    "idx_vuln": 204198,
+    "idx_patched": 58747,
+    "project": "openjpeg",
+    "commit_id_vuln": "c22cbd8bdf8ff2ae372f94391a4be2d322b36b41",
+    "commit_id_patched": "e5285319229a5d77bf316bb0d3a6cbd3cb8666d9"
+   },
+   {
+    "pair_position": 2665,
+    "idx_vuln": 204372,
+    "idx_patched": 174120,
+    "project": "linux",
+    "commit_id_vuln": "48fb6f4db940e92cfb16cd878cddd59ea6120d06",
+    "commit_id_patched": "fbe0e839d1e22d88810f3ee3e2f1479be4c0aa4a"
+   },
+   {
+    "pair_position": 2685,
+    "idx_vuln": 204525,
+    "idx_patched": 68533,
+    "project": "openjpeg",
+    "commit_id_vuln": "ad593c9e0622e0d8d87228e67e4dbd36243ffd22",
+    "commit_id_patched": "162f6199c0cd3ec1c6c6dc65e41b2faab92b2d91"
+   },
+   {
+    "pair_position": 2859,
+    "idx_vuln": 206690,
+    "idx_patched": 81717,
+    "project": "linux",
+    "commit_id_vuln": "fe9c842695e26d8116b61b80bfb905356f07834b",
+    "commit_id_patched": "58bdd544e2933a21a51eecf17c3f5f94038261b5"
+   },
+   {
+    "pair_position": 3280,
+    "idx_vuln": 210916,
+    "idx_patched": 69666,
+    "project": "ImageMagick",
+    "commit_id_vuln": "ae04fa4be910255e5d363edebd77adeee99a525d",
+    "commit_id_patched": "db0add932fb850d762b02604ca3053b7d7ab6deb"
+   },
+   {
+    "pair_position": 3467,
+    "idx_vuln": 213575,
+    "idx_patched": 77512,
+    "project": "w3m",
+    "commit_id_vuln": "ec99f186380d26ebf791569fdbc56dae60632365",
+    "commit_id_patched": "8354763b90490d4105695df52674d0fcef823e92"
+   },
+   {
+    "pair_position": 3688,
+    "idx_vuln": 216354,
+    "idx_patched": 175178,
+    "project": "openssl",
+    "commit_id_vuln": "006cd7083f76ed5cb0d9a914857e9231ef1bc317",
+    "commit_id_patched": "feba02f3919495e1b960c33ba849e10e77d0785d"
+   },
+   {
+    "pair_position": 3708,
+    "idx_vuln": 216630,
+    "idx_patched": 16373,
+    "project": "openssl",
+    "commit_id_vuln": "1bbe48ab149893a78bf99c8eb8895c928900a16f",
+    "commit_id_patched": "2c0d295e26306e15a92eb23a84a1802005c1c137"
+   }
+  ]
+ },
+ "valid": {
+  "pairs_in_file": 480,
+  "dropped_pair_positions": [],
+  "commit_mismatch": []
+ },
+ "test": {
+  "pairs_in_file": 435,
+  "dropped_pair_positions": [],
+  "commit_mismatch": [
+   {
+    "pair_position": 125,
+    "idx_vuln": 197517,
+    "idx_patched": 230147,
+    "project": "glewlwyd",
+    "commit_id_vuln": "0efd112bb62f566877750ad62ee828bff579b4e2",
+    "commit_id_patched": "4c5597c155bfbaf6491cf6b83479d241ae66940a"
+   },
+   {
+    "pair_position": 133,
+    "idx_vuln": 197796,
+    "idx_patched": 187732,
+    "project": "qemu",
+    "commit_id_vuln": "f9a70e79391f6d7c2a912d785239ee8effc1922d",
+    "commit_id_patched": "e6908bfe8e07f2b452e78e677da1b45b1c0f6829"
+   }
+  ]
+ }
+}

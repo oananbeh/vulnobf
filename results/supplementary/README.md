@@ -1,0 +1,3 @@
+# Supplementary: per-pair outcomes
+
+`pair_outcomes_T0.csv.gz` has one row per function, condition, seed and detector for the six primary detectors (regime T0 for the trained ones): columns `setting` (chronological or random), `detector_regime`, `seed`, `condition` (clean, five operators, composition, and the N1/N2 normalized variants), `pair_id`, `role` (vuln or patched), `target`, `pred` and `score`. A pair is correct when the vuln row is predicted 1 and the patched row of the same `pair_id` is predicted 0. Encoders have five seeds; the other detectors have seed 0 only. Generated from `results/raw/*/seed_*_predictions.jsonl`.

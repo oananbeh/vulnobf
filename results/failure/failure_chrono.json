@@ -1,0 +1,342 @@
+{
+ "setting": "chrono",
+ "n_test_pairs": 435,
+ "edit_codebert": {
+  "tokenizer": "model",
+  "changed_tokens_median": 21.0,
+  "changed_tokens_p90": 96.60000000000002,
+  "share_edit_le_5_tokens": 0.15402298850574714,
+  "share_identical_in_512_window": 0.3724137931034483,
+  "share_first_diff_beyond_510": 0.3724137931034483
+ },
+ "edit_unixcoder": {
+  "tokenizer": "model",
+  "changed_tokens_median": 21.0,
+  "changed_tokens_p90": 96.60000000000002,
+  "share_edit_le_5_tokens": 0.15402298850574714,
+  "share_identical_in_512_window": 0.30344827586206896,
+  "share_first_diff_beyond_510": 0.30344827586206896
+ },
+ "function_length_regex_tokens": {
+  "median": 528.0,
+  "p90": 2446.4000000000024,
+  "share_over_510": 0.5149425287356322
+ },
+ "length_only_auc": 0.483466772360946,
+ "share_patched_longer_than_vuln": 0.8022988505747126,
+ "project_overlap_test_in_train": 0.8275862068965517,
+ "bow_top_vulnerable_tokens": [
+  [
+   "there",
+   0.888
+  ],
+  [
+   "some",
+   0.721
+  ],
+  [
+   "sprintf",
+   0.685
+  ],
+  [
+   "curr",
+   0.602
+  ],
+  [
+   "int64",
+   0.586
+  ],
+  [
+   "lastrow",
+   0.568
+  ],
+  [
+   "offsets",
+   0.562
+  ],
+  [
+   "PRIu32",
+   0.559
+  ],
+  [
+   "np2",
+   0.558
+  ],
+  [
+   "tmpretval",
+   0.546
+  ],
+  [
+   "shape",
+   0.54
+  ],
+  [
+   "switch",
+   0.533
+  ],
+  [
+   "ConstrainColormapIndex",
+   0.53
+  ],
+  [
+   "SetPixelIndex",
+   0.516
+  ],
+  [
+   "sch_start",
+   0.501
+  ],
+  [
+   "Stream_Free",
+   0.489
+  ],
+  [
+   "ps_tu",
+   0.482
+  ],
+  [
+   "OK",
+   0.481
+  ],
+  [
+   "sbuf",
+   0.478
+  ],
+  [
+   "stop",
+   0.476
+  ],
+  [
+   "our",
+   0.475
+  ],
+  [
+   "set_acl",
+   0.468
+  ],
+  [
+   "siz",
+   0.468
+  ],
+  [
+   "until",
+   0.463
+  ],
+  [
+   "copy_from_user",
+   0.454
+  ]
+ ],
+ "bow_top_benign_tokens": [
+  [
+   "OFFSET_OOB",
+   -1.143
+  ],
+  [
+   "inputs",
+   -1.096
+  ],
+  [
+   "overflow",
+   -1.044
+  ],
+  [
+   "ENODEV",
+   -0.97
+  ],
+  [
+   "kfree",
+   -0.933
+  ],
+  [
+   "ConstrainPixelOffset",
+   -0.881
+  ],
+  [
+   "PerceptibleReciprocal",
+   -0.878
+  ],
+  [
+   "got",
+   -0.875
+  ],
+  [
+   "MIN",
+   -0.871
+  ],
+  [
+   "||",
+   -0.86
+  ],
+  [
+   "kerCorruptedMetadata",
+   -0.837
+  ],
+  [
+   "memset",
+   -0.805
+  ],
+  [
+   "x534e4554",
+   -0.792
+  ],
+  [
+   "invalid",
+   -0.787
+  ],
+  [
+   "too",
+   -0.779
+  ],
+  [
+   "crbug",
+   -0.771
+  ],
+  [
+   "UINT32_MAX",
+   -0.754
+  ],
+  [
+   "SplObjectStorage",
+   -0.748
+  ],
+  [
+   "https",
+   -0.737
+  ],
+  [
+   ">=",
+   -0.732
+  ],
+  [
+   "Invalid",
+   -0.73
+  ],
+  [
+   "libssh2_sha1_update",
+   -0.724
+  ],
+  [
+   "SIZE_MAX",
+   -0.72
+  ],
+  [
+   "RelinquishMagickMemory",
+   -0.709
+  ],
+  [
+   "failure",
+   -0.681
+  ]
+ ],
+ "bow_share_identifier_in_top400": 0.9625,
+ "bow_pair_gap_equals_edit_tokens": 1.0,
+ "bow_pairs_gap_positive": 0.735632183908046,
+ "bow_gap_median_abs": 0.43266758376936654,
+ "detectors": {
+  "bow": {
+   "pairs": 435,
+   "share_same_label_in_pair": 0.8873563218390804,
+   "share_identical_score_in_pair": 0.04367816091954023,
+   "share_vuln_scored_higher": 0.7574712643678161,
+   "spearman_abs_gap_vs_edit_size": 0.5683938396285563,
+   "auc_by_length_tercile": [
+    0.5702987279050931,
+    0.5576246194824962,
+    0.5280714285714285
+   ],
+   "auc_overall": 0.5484106222750693
+  },
+  "codebert_v1": {
+   "pairs": 435,
+   "share_same_label_in_pair": 0.9770114942528736,
+   "share_identical_score_in_pair": 0.3724137931034483,
+   "share_vuln_scored_higher": 0.6183908045977011,
+   "spearman_abs_gap_vs_edit_size": 0.18058313571817936,
+   "auc_by_length_tercile": [
+    0.5544570965743961,
+    0.5417380136986302,
+    0.498547619047619
+   ],
+   "auc_overall": 0.5365596512088783
+  },
+  "unixcoder_v1": {
+   "pairs": 435,
+   "share_same_label_in_pair": 0.9310344827586207,
+   "share_identical_score_in_pair": 0.30344827586206896,
+   "share_vuln_scored_higher": 0.664367816091954,
+   "spearman_abs_gap_vs_edit_size": 0.251534846385089,
+   "auc_by_length_tercile": [
+    0.5684644337510124,
+    0.5721080669710806,
+    0.5114047619047619
+   ],
+   "auc_overall": 0.5515999471528603
+  },
+  "codebert_v2": {
+   "pairs": 435,
+   "share_same_label_in_pair": 0.8942528735632184,
+   "share_identical_score_in_pair": 0.3724137931034483,
+   "share_vuln_scored_higher": 0.6160919540229886,
+   "spearman_abs_gap_vs_edit_size": 0.19726753425446722,
+   "auc_by_length_tercile": [
+    0.5731811901472199,
+    0.540953196347032,
+    0.5137857142857143
+   ],
+   "auc_overall": 0.5484898929845422
+  },
+  "unixcoder_v2": {
+   "pairs": 435,
+   "share_same_label_in_pair": 0.8850574712643678,
+   "share_identical_score_in_pair": 0.30344827586206896,
+   "share_vuln_scored_higher": 0.6068965517241379,
+   "spearman_abs_gap_vs_edit_size": 0.16917116285528014,
+   "auc_by_length_tercile": [
+    0.6051026728286246,
+    0.584046803652968,
+    0.49897619047619046
+   ],
+   "auc_overall": 0.5663707226846346
+  },
+  "qwen": {
+   "pairs": 435,
+   "share_same_label_in_pair": 0.9517241379310345,
+   "share_identical_score_in_pair": 0.08275862068965517,
+   "share_vuln_scored_higher": 0.5517241379310345,
+   "spearman_abs_gap_vs_edit_size": 0.2952718671246846,
+   "auc_by_length_tercile": [
+    0.5102911048644528,
+    0.5108923135464232,
+    0.5005952380952381
+   ],
+   "auc_overall": 0.510159862597437
+  },
+  "flawfinder": {
+   "pairs": 435,
+   "share_same_label_in_pair": 0.9770114942528736,
+   "share_identical_score_in_pair": 0.9563218390804598,
+   "share_vuln_scored_higher": 0.503448275862069,
+   "spearman_abs_gap_vs_edit_size": 0.032722657472721364,
+   "auc_by_length_tercile": [
+    0.5055743484682452,
+    0.5125095129375952,
+    0.4943333333333334
+   ],
+   "auc_overall": 0.49959307702470607
+  },
+  "cppcheck": {
+   "pairs": 435,
+   "share_same_label_in_pair": 0.9816091954022989,
+   "share_identical_score_in_pair": 0.9770114942528736,
+   "share_vuln_scored_higher": 0.5045977011494253,
+   "spearman_abs_gap_vs_edit_size": -0.001099745090523998,
+   "auc_by_length_tercile": [
+    0.49633141169183864,
+    0.5119387366818874,
+    0.5108571428571429
+   ],
+   "auc_overall": 0.5045131457259876
+  }
+ }
+}

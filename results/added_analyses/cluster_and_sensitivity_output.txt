@@ -1,0 +1,96 @@
+
+=== chrono: 435 pairs, 143 projects, effective clusters 17.1; largest [('tensorflow', 72), ('linux', 57), ('vim', 38)]
+clean metrics (est [pair CI] [cluster CI] DEFF):
+  bow        pair_correct  0.101 [0.074,0.131] [0.071,0.132] DEFF 1.15
+  bow        ranking_share 0.757 [0.718,0.797] [0.717,0.797] DEFF 1.05
+  codebert   pair_correct  0.055 [0.042,0.069] [0.040,0.068] DEFF 1.03
+  codebert   ranking_share 0.577 [0.556,0.599] [0.554,0.595] DEFF 0.93
+  unixcoder  pair_correct  0.099 [0.077,0.123] [0.074,0.132] DEFF 1.67
+  unixcoder  ranking_share 0.611 [0.583,0.639] [0.578,0.643] DEFF 1.32
+  qwen       pair_correct  0.030 [0.016,0.046] [0.013,0.052] DEFF 1.49
+  qwen       ranking_share 0.552 [0.506,0.595] [0.501,0.600] DEFF 1.18
+  flawfinder pair_correct  0.011 [0.002,0.023] [0.003,0.026] DEFF 1.34
+  flawfinder ranking_share 0.503 [0.493,0.514] [0.494,0.514] DEFF 0.94
+  cppcheck   pair_correct  0.014 [0.005,0.025] [0.005,0.027] DEFF 1.03
+  cppcheck   ranking_share 0.505 [0.498,0.511] [0.499,0.512] DEFF 0.92
+  length     pair_correct  0.802 [0.763,0.839] [0.754,0.847] DEFF 1.57
+  length     ranking_share 0.848 [0.816,0.878] [0.808,0.882] DEFF 1.44
+length minus detector, ranking_share: strongest observed = bow, diff +0.091; max-over-detectors-resampled diff +0.091 CI [0.04223421735768467, 0.12784189097193135]; IUT one-sided p 0.0006
+   bow        diff +0.091 cluster CI [+0.042,+0.128] p2 0.0012 holm 0.0012
+   codebert   diff +0.271 cluster CI [+0.233,+0.305] p2 0.0001 holm 0.0006
+   unixcoder  diff +0.238 cluster CI [+0.188,+0.275] p2 0.0001 holm 0.0006
+   qwen       diff +0.297 cluster CI [+0.236,+0.348] p2 0.0001 holm 0.0006
+   flawfinder diff +0.345 cluster CI [+0.301,+0.381] p2 0.0001 holm 0.0006
+   cppcheck   diff +0.344 cluster CI [+0.301,+0.379] p2 0.0001 holm 0.0006
+length minus detector, pair_correct: strongest observed = bow, diff +0.701; max-over-detectors-resampled diff +0.701 CI [0.6389037290715373, 0.7417690247360958]; IUT one-sided p 0.0001
+   bow        diff +0.701 cluster CI [+0.648,+0.747] p2 0.0001 holm 0.0006  McNemar L-only/D-only 306/1 p 2.36e-90
+   codebert   diff +0.747 cluster CI [+0.701,+0.790] p2 0.0001 holm 0.0006  McNemar L-only/D-only 332/0 p 2.29e-100
+   unixcoder  diff +0.703 cluster CI [+0.642,+0.755] p2 0.0001 holm 0.0006  McNemar L-only/D-only 318/1 p 5.99e-94
+   qwen       diff +0.772 cluster CI [+0.713,+0.826] p2 0.0001 holm 0.0006  McNemar L-only/D-only 342/6 p 8.39e-93
+   flawfinder diff +0.791 cluster CI [+0.736,+0.839] p2 0.0001 holm 0.0006  McNemar L-only/D-only 347/3 p 6.23e-99
+   cppcheck   diff +0.789 cluster CI [+0.735,+0.838] p2 0.0001 holm 0.0006  McNemar L-only/D-only 344/1 p 9.66e-102
+RQ1 survivors (Holm within detector < 0.05): pair-correct naive / cluster; ranking share naive / cluster
+  pair_correct  holm_mcnemar_majority    1 [('bow', 'strenc', 0.0)]
+  pair_correct  holm_signflip_pair       1 [('bow', 'strenc', 0.0006)]
+  pair_correct  holm_signflip_cluster    1 [('bow', 'strenc', 0.0006)]
+  pair_correct  holm_pair                3 [('bow', 'strenc', 0.0006), ('qwen', 'deadcode', 0.0336), ('cppcheck', 'deadcode', 0.0288)]
+  pair_correct  holm_cluster             2 [('bow', 'strenc', 0.0006), ('cppcheck', 'deadcode', 0.0252)]
+  ranking_share holm_signflip_pair       5 [('bow', 'strenc', 0.0006), ('bow', 'deadcode', 0.0132), ('bow', 'opaque', 0.0006), ('bow', 'allops', 0.0006), ('codebert', 'opaque', 0.0456)]
+  ranking_share holm_signflip_cluster    5 [('bow', 'strenc', 0.0006), ('bow', 'deadcode', 0.0066), ('bow', 'opaque', 0.0006), ('bow', 'allops', 0.0006), ('codebert', 'opaque', 0.0348)]
+  ranking_share holm_pair                5 [('bow', 'strenc', 0.0006), ('bow', 'deadcode', 0.0156), ('bow', 'opaque', 0.0006), ('bow', 'allops', 0.0006), ('codebert', 'opaque', 0.0396)]
+  ranking_share holm_cluster             5 [('bow', 'strenc', 0.0006), ('bow', 'deadcode', 0.0036), ('bow', 'opaque', 0.0006), ('bow', 'allops', 0.0006), ('codebert', 'opaque', 0.0144)]
+MDE (80% power, alpha 0.05) per detector: median over operators of [exact pair-correct (independent pairs), exact x sqrt(DEFF), cluster-normal ranking share]; nan = 80% power not reachable
+   bow        0.043 0.046 0.065
+   codebert   0.021 0.021 0.032
+   unixcoder  0.026 0.028 0.048
+   qwen       0.027 0.028 0.085
+   flawfinder nan nan 0.009
+   cppcheck   nan nan 0.002
+
+=== random: 470 pairs, 166 projects, effective clusters 19.4; largest [('linux', 93), ('ImageMagick', 23), ('tensorflow', 20)]
+clean metrics (est [pair CI] [cluster CI] DEFF):
+  bow        pair_correct  0.109 [0.081,0.136] [0.083,0.138] DEFF 0.99
+  bow        ranking_share 0.711 [0.670,0.751] [0.669,0.764] DEFF 1.38
+  codebert   pair_correct  0.059 [0.046,0.073] [0.043,0.073] DEFF 1.25
+  codebert   ranking_share 0.599 [0.575,0.621] [0.575,0.623] DEFF 1.08
+  unixcoder  pair_correct  0.111 [0.089,0.135] [0.088,0.135] DEFF 1.04
+  unixcoder  ranking_share 0.597 [0.570,0.625] [0.569,0.635] DEFF 1.41
+  qwen       pair_correct  0.023 [0.011,0.038] [0.010,0.042] DEFF 1.38
+  qwen       ranking_share 0.510 [0.466,0.554] [0.460,0.556] DEFF 1.16
+  flawfinder pair_correct  0.006 [0.000,0.015] [0.000,0.015] DEFF 1.12
+  flawfinder ranking_share 0.493 [0.483,0.501] [0.484,0.504] DEFF 1.20
+  cppcheck   pair_correct  0.011 [0.002,0.021] [0.003,0.021] DEFF 0.89
+  cppcheck   ranking_share 0.501 [0.495,0.509] [0.493,0.507] DEFF 0.95
+  length     pair_correct  0.823 [0.789,0.857] [0.789,0.865] DEFF 1.20
+  length     ranking_share 0.862 [0.833,0.890] [0.832,0.898] DEFF 1.30
+length minus detector, ranking_share: strongest observed = bow, diff +0.151; max-over-detectors-resampled diff +0.151 CI [0.10513971458800417, 0.1965117725326854]; IUT one-sided p 0.0001
+   bow        diff +0.151 cluster CI [+0.105,+0.197] p2 0.0001 holm 0.0006
+   codebert   diff +0.263 cluster CI [+0.226,+0.308] p2 0.0001 holm 0.0006
+   unixcoder  diff +0.264 cluster CI [+0.225,+0.302] p2 0.0001 holm 0.0006
+   qwen       diff +0.352 cluster CI [+0.308,+0.408] p2 0.0001 holm 0.0006
+   flawfinder diff +0.369 cluster CI [+0.339,+0.404] p2 0.0001 holm 0.0006
+   cppcheck   diff +0.361 cluster CI [+0.329,+0.399] p2 0.0001 holm 0.0006
+length minus detector, pair_correct: strongest observed = unixcoder, diff +0.712; max-over-detectors-resampled diff +0.712 CI [0.6702813860510954, 0.7510500198491465]; IUT one-sided p 0.0001
+   bow        diff +0.715 cluster CI [+0.678,+0.760] p2 0.0001 holm 0.0006  McNemar L-only/D-only 344/8 p 1.2e-90
+   codebert   diff +0.764 cluster CI [+0.727,+0.810] p2 0.0001 holm 0.0006  McNemar L-only/D-only 371/0 p 4.16e-112
+   unixcoder  diff +0.712 cluster CI [+0.672,+0.760] p2 0.0001 holm 0.0006  McNemar L-only/D-only 348/5 p 4.91e-96
+   qwen       diff +0.800 cluster CI [+0.763,+0.843] p2 0.0001 holm 0.0006  McNemar L-only/D-only 378/2 p 5.88e-110
+   flawfinder diff +0.817 cluster CI [+0.781,+0.860] p2 0.0001 holm 0.0006  McNemar L-only/D-only 385/1 p 4.91e-114
+   cppcheck   diff +0.813 cluster CI [+0.775,+0.857] p2 0.0001 holm 0.0006  McNemar L-only/D-only 383/1 p 1.95e-113
+RQ1 survivors (Holm within detector < 0.05): pair-correct naive / cluster; ranking share naive / cluster
+  pair_correct  holm_mcnemar_majority    4 [('bow', 'strenc', 0.0313), ('qwen', 'deadcode', 0.0001), ('qwen', 'allops', 0.0261), ('cppcheck', 'deadcode', 0.0117)]
+  pair_correct  holm_signflip_pair       4 [('bow', 'strenc', 0.0276), ('qwen', 'deadcode', 0.0006), ('qwen', 'allops', 0.0275), ('cppcheck', 'deadcode', 0.0096)]
+  pair_correct  holm_signflip_cluster    2 [('bow', 'strenc', 0.009), ('qwen', 'deadcode', 0.0012)]
+  pair_correct  holm_pair                4 [('bow', 'strenc', 0.0192), ('qwen', 'deadcode', 0.0006), ('qwen', 'allops', 0.019), ('cppcheck', 'deadcode', 0.0024)]
+  pair_correct  holm_cluster             3 [('bow', 'strenc', 0.0036), ('qwen', 'deadcode', 0.0006), ('cppcheck', 'deadcode', 0.0096)]
+  ranking_share holm_signflip_pair       4 [('bow', 'strenc', 0.0006), ('bow', 'opaque', 0.0006), ('bow', 'allops', 0.018), ('codebert', 'allops', 0.024)]
+  ranking_share holm_signflip_cluster    4 [('bow', 'strenc', 0.0045), ('bow', 'opaque', 0.0006), ('bow', 'allops', 0.0045), ('codebert', 'allops', 0.0366)]
+  ranking_share holm_pair                4 [('bow', 'strenc', 0.0006), ('bow', 'opaque', 0.001), ('bow', 'allops', 0.0144), ('codebert', 'allops', 0.0192)]
+  ranking_share holm_cluster             4 [('bow', 'strenc', 0.0006), ('bow', 'opaque', 0.0006), ('bow', 'allops', 0.0008), ('codebert', 'allops', 0.018)]
+MDE (80% power, alpha 0.05) per detector: median over operators of [exact pair-correct (independent pairs), exact x sqrt(DEFF), cluster-normal ranking share]; nan = 80% power not reachable
+   bow        0.041 0.041 0.035
+   codebert   0.022 0.022 0.032
+   unixcoder  0.030 0.031 0.050
+   qwen       0.028 0.029 0.082
+   flawfinder nan nan 0.011
+   cppcheck   0.019 0.019 0.002

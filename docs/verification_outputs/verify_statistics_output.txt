@@ -1,0 +1,4 @@
+PASSED 656  FAILED 0
+NOTE: ranking-share p: two-sided percentile-bootstrap p = 2*min(P*(d<=0), P*(d>=0)), floor 1e-4, Holm over six operators; stated in the Methods of the paper; this script is the release script that computes these values (use --json to store the table).
+NOTE: rq2 all-ops regime CodeBERT random pair-correct (mean of the five operator conditions) = 0.029
+NOTE: rq3 UniXcoder random N1 cells with Holm p<0.05: n=9, adjusted p range 0.018-0.042, change range -0.048..-0.024

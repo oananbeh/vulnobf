@@ -1,0 +1,7 @@
+condition: codebert__T0__rnd
+detector: encoder
+model_id: microsoft/codebert-base
+regime: T0
+train_ops: []
+data:
+  processed_dir: data/processed_random

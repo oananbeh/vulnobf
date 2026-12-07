@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper and this software as below."
+title: "vulnobf: replication package for a pair-level evaluation of vulnerability detectors under code obfuscation on PrimeVul"
+version: 1.0.0
+# date-released is filled in when the repository is published.
+repository-code: "https://github.com/oananbeh/vulnobf"
+url: "https://github.com/oananbeh/vulnobf"
+authors:
+  - family-names: Alali
+    given-names: Dafer
+    email: dalali@mu.edu.iq
+    affiliation: "Cybersecurity Engineering Department, College of Artificial Intelligence & Cybersecurity Engineering, Al-Muthanna University, Iraq"
+  - family-names: Ananbeh
+    given-names: Obieda
+    email: oananbeh@oakland.edu
+    affiliation: "Department of Computer Science, Oakland University, Rochester, Michigan, USA"
+    # orcid: "https://orcid.org/[ORCID]"
+license: MIT

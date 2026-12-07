@@ -1,0 +1,12 @@
+condition: unixcoder__Tall__rnd
+detector: encoder
+model_id: microsoft/unixcoder-base
+regime: Tall
+train_ops:
+- rename
+- strenc
+- deadcode
+- opaque
+- flatten
+data:
+  processed_dir: data/processed_random

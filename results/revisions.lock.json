@@ -1,0 +1,7 @@
+{
+ "dataset:colin/PrimeVul": "4fd7158322872d711e90f091dbd8673ef32cb1be",
+ "model:microsoft/codebert-base": "3b0952feddeffad0063f274080e3c23d75e7eb39",
+ "model:microsoft/unixcoder-base": "5604afdc964f6c53782a6813140ade5216b99006",
+ "model:Qwen/Qwen2.5-Coder-7B-Instruct": "c03e6d358207e414f1eca0bb1891e29f1db0e242",
+ "model:Qwen/Qwen2.5-Coder-0.5B-Instruct": "ea3f2471cf1b1f0db85067f1ef93848e38e88c25"
+}
